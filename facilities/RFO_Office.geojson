@@ -1,0 +1,21 @@
+{
+"type": "FeatureCollection",
+"name": "RFO_Office",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Sr.no": 1, "Range": "Gondia", "Rfo name": "Prashant Humane", "Mobile no": 9960183186, "M_Lat": 21.46972222, "M_long": 80.19027778 }, "geometry": { "type": "Point", "coordinates": [ 80.19027778, 21.46972222 ] } },
+{ "type": "Feature", "properties": { "Sr.no": 3, "Range": "Tirora", "Rfo name": "Prashant Humane (add)", "Mobile no": 9960183186, "M_Lat": 21.4104894, "M_long": 79.9238883 }, "geometry": { "type": "Point", "coordinates": [ 79.9238883, 21.4104894 ] } },
+{ "type": "Feature", "properties": { "Sr.no": 4, "Range": "Deori", "Rfo name": "Shubhangi Vishal Dhote-Mishra", "Mobile no": 7796808022, "M_Lat": 21.0722222, "M_long": 80.3688889 }, "geometry": { "type": "Point", "coordinates": [ 80.3688889, 21.0722222 ] } },
+{ "type": "Feature", "properties": { "Sr.no": 5, "Range": "Amgaon", "Rfo name": "Sheshraj Khushal Akare", "Mobile no": 9049278718, "M_Lat": 21.35416667, "M_long": 80.37166667 }, "geometry": { "type": "Point", "coordinates": [ 80.37166667, 21.35416667 ] } },
+{ "type": "Feature", "properties": { "Sr.no": 6, "Range": "Salekasa", "Rfo name": "SHIR A.B.WALKE", "Mobile no": 9049641635, "M_Lat": 21.30416667, "M_long": 80.49444444 }, "geometry": { "type": "Point", "coordinates": [ 80.49444444, 21.30416667 ] } },
+{ "type": "Feature", "properties": { "Sr.no": 7, "Range": "Sadak Arjuni", "Rfo name": "Sachin Ramchandra Thakare", "Mobile no": 9637060888, "M_Lat": 21.066248, "M_long": 80.237602 }, "geometry": { "type": "Point", "coordinates": [ 80.237602, 21.066248 ] } },
+{ "type": "Feature", "properties": { "Sr.no": 8, "Range": "Chichgarh", "Rfo name": "Prashant Bhashkar Wade", "Mobile no": 8007351413, "M_Lat": 20.89333333, "M_long": 80.37583333000001 }, "geometry": { "type": "Point", "coordinates": [ 80.37583333, 20.89333333 ] } },
+{ "type": "Feature", "properties": { "Sr.no": 9, "Range": "Gothangaon", "Rfo name": "M.C.Pawar", "Mobile no": 9860272720, "M_Lat": 20.8120783, "M_long": 80.139514 }, "geometry": { "type": "Point", "coordinates": [ 80.139514, 20.8120783 ] } },
+{ "type": "Feature", "properties": { "Sr.no": 10, "Range": "Arjuni Morgaon", "Rfo name": "Rajendra M Bahure", "Mobile no": 9604659282, "M_Lat": 20.81833333, "M_long": 80.20027778 }, "geometry": { "type": "Point", "coordinates": [ 80.20027778, 20.81833333 ] } },
+{ "type": "Feature", "properties": { "Sr.no": 11, "Range": "Navegaon Bandh", "Rfo name": "Bhagwan Marbate", "Mobile no": 8830860218, "M_Lat": 20.9101786, "M_long": 80.0887981 }, "geometry": { "type": "Point", "coordinates": [ 80.0887981, 20.9101786 ] } },
+{ "type": "Feature", "properties": { "Sr.no": 12, "Range": "Navegaon depo", "Rfo name": "Ghanshyam Thombare", "Mobile no": 9404315464, "M_Lat": 20.914788, "M_long": 80.102441 }, "geometry": { "type": "Point", "coordinates": [ 80.102441, 20.914788 ] } },
+{ "type": "Feature", "properties": { "Sr.no": 13, "Range": "Dongargaon depo", "Rfo name": "Sachin Ramchandra Thakare", "Mobile no": 9637060888, "M_Lat": 21.58583333, "M_long": 80.23722222000001 }, "geometry": { "type": "Point", "coordinates": [ 80.23722222, 21.58583333 ] } },
+{ "type": "Feature", "properties": { "Sr.no": 14, "Range": "Gondia -Protection 1", "Rfo name": "Rajendra Pundalik Kumbhare", "Mobile no": 8275228516, "M_Lat": 21.46944444, "M_long": 80.19055556000001 }, "geometry": { "type": "Point", "coordinates": [ 80.19055556, 21.46944444 ] } },
+{ "type": "Feature", "properties": { "Sr.no": 14, "Range": "Gondia -Protection 2", "Rfo name": "Pranay Vijay Ganvir", "Mobile no": 9890943055, "M_Lat": 20.914788, "M_long": 80.102441 }, "geometry": { "type": "Point", "coordinates": [ 80.102441, 20.914788 ] } }
+]
+}
