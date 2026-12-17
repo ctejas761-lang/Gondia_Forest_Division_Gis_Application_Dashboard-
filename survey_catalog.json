@@ -1,0 +1,5400 @@
+{
+  "talukas": [
+    {
+      "name": "Amgaon",
+      "villages": [
+        {
+          "name": "Amgaon bk. (CT)",
+          "files": [
+            "Survey_Amgaon_1/Amgaon bk. (CT).geojson"
+          ]
+        },
+        {
+          "name": "Anjora.",
+          "files": [
+            "Survey_Amgaon_1/Anjora.geojson"
+          ]
+        },
+        {
+          "name": "Asordi",
+          "files": [
+            "Survey_Amgaon_1/Asordi.geojson"
+          ]
+        },
+        {
+          "name": "Bagheda",
+          "files": [
+            "Survey_Amgaon_1/Bagheda.geojson"
+          ]
+        },
+        {
+          "name": "Bamhani",
+          "files": [
+            "Survey_Amgaon_1/Bamhani.geojson"
+          ]
+        },
+        {
+          "name": "Bangaon",
+          "files": [
+            "Survey_Amgaon_1/Bangaon.geojson"
+          ]
+        },
+        {
+          "name": "Baniyatola",
+          "files": [
+            "Survey_Amgaon_1/Baniyatola.geojson"
+          ]
+        },
+        {
+          "name": "Banjaritola",
+          "files": [
+            "Survey_Amgaon_1/Banjaritola.geojson"
+          ]
+        },
+        {
+          "name": "Basipar",
+          "files": [
+            "Survey_Amgaon_1/Basipar.geojson"
+          ]
+        },
+        {
+          "name": "Bhajiyapar",
+          "files": [
+            "Survey_Amgaon_1/Bhajiyapar.geojson"
+          ]
+        },
+        {
+          "name": "Bhalitola",
+          "files": [
+            "Survey_Amgaon_1/Bhalitola.geojson"
+          ]
+        },
+        {
+          "name": "Bhosa",
+          "files": [
+            "Survey_Amgaon_1/Bhosa.geojson"
+          ]
+        },
+        {
+          "name": "Birsi",
+          "files": [
+            "Survey_Amgaon_1/Birsi.geojson"
+          ]
+        },
+        {
+          "name": "Boda",
+          "files": [
+            "Survey_Amgaon_1/Boda.geojson"
+          ]
+        },
+        {
+          "name": "Borkanhar",
+          "files": [
+            "Survey_Amgaon_1/Borkanhar.geojson"
+          ]
+        },
+        {
+          "name": "Bothali",
+          "files": [
+            "Survey_Amgaon_1/Bothali.geojson"
+          ]
+        },
+        {
+          "name": "Buraditola",
+          "files": [
+            "Survey_Amgaon_1/Buraditola.geojson"
+          ]
+        },
+        {
+          "name": "Chichtola",
+          "files": [
+            "Survey_Amgaon_1/Chichtola.geojson"
+          ]
+        },
+        {
+          "name": "Chimantola",
+          "files": [
+            "Survey_Amgaon_1/Chimantola.geojson"
+          ]
+        },
+        {
+          "name": "Chirchalbandh",
+          "files": [
+            "Survey_Amgaon_1/Chirchalbandh.geojson"
+          ]
+        },
+        {
+          "name": "Dahegaon",
+          "files": [
+            "Survey_Amgaon_1/Dahegaon.geojson"
+          ]
+        },
+        {
+          "name": "Dhamangaon",
+          "files": [
+            "Survey_Amgaon_1/Dhamangaon.geojson"
+          ]
+        },
+        {
+          "name": "Dhawaditola",
+          "files": [
+            "Survey_Amgaon_1/Dhawaditola.geojson"
+          ]
+        },
+        {
+          "name": "Dhobitola",
+          "files": [
+            "Survey_Amgaon_1/Dhobitola.geojson"
+          ]
+        },
+        {
+          "name": "Dongargaon",
+          "files": [
+            "Survey_Amgaon_1/Dongargaon.geojson"
+          ]
+        },
+        {
+          "name": "Fukimeta",
+          "files": [
+            "Survey_Amgaon_2/Fukimeta.geojson"
+          ]
+        },
+        {
+          "name": "Ghattemani",
+          "files": [
+            "Survey_Amgaon_2/Ghattemani.geojson"
+          ]
+        },
+        {
+          "name": "Girola",
+          "files": [
+            "Survey_Amgaon_2/Girola.geojson"
+          ]
+        },
+        {
+          "name": "Gortha",
+          "files": [
+            "Survey_Amgaon_2/Gortha.geojson"
+          ]
+        },
+        {
+          "name": "Gosaitola",
+          "files": [
+            "Survey_Amgaon_2/Gosaitola.geojson"
+          ]
+        },
+        {
+          "name": "Jambhurtola",
+          "files": [
+            "Survey_Amgaon_2/Jambhurtola.geojson"
+          ]
+        },
+        {
+          "name": "Jamkhari",
+          "files": [
+            "Survey_Amgaon_2/Jamkhari.geojson"
+          ]
+        },
+        {
+          "name": "Jawari",
+          "files": [
+            "Survey_Amgaon_2/Jawari.geojson"
+          ]
+        },
+        {
+          "name": "Kalimati",
+          "files": [
+            "Survey_Amgaon_2/Kalimati.geojson"
+          ]
+        },
+        {
+          "name": "Karanji",
+          "files": [
+            "Survey_Amgaon_2/Karanji.geojson"
+          ]
+        },
+        {
+          "name": "Katangtola",
+          "files": [
+            "Survey_Amgaon_2/Katangtola.geojson"
+          ]
+        },
+        {
+          "name": "Kattipar",
+          "files": [
+            "Survey_Amgaon_2/Kattipar.geojson"
+          ]
+        },
+        {
+          "name": "Katurli",
+          "files": [
+            "Survey_Amgaon_2/Katurli.geojson"
+          ]
+        },
+        {
+          "name": "Kawadi",
+          "files": [
+            "Survey_Amgaon_2/Kawadi.geojson"
+          ]
+        },
+        {
+          "name": "Khursipar",
+          "files": [
+            "Survey_Amgaon_2/Khursipar.geojson"
+          ]
+        },
+        {
+          "name": "Khursipartola",
+          "files": [
+            "Survey_Amgaon_2/Khursipartola.geojson"
+          ]
+        },
+        {
+          "name": "Kikaripar",
+          "files": [
+            "Survey_Amgaon_2/Kikaripar.geojson"
+          ]
+        },
+        {
+          "name": "Kindgipar.",
+          "files": [
+            "Survey_Amgaon_2/Kindgipar.geojson"
+          ]
+        },
+        {
+          "name": "Kopitola",
+          "files": [
+            "Survey_Amgaon_2/Kopitola.geojson"
+          ]
+        },
+        {
+          "name": "Kosamtola",
+          "files": [
+            "Survey_Amgaon_2/Kosamtola.geojson"
+          ]
+        },
+        {
+          "name": "Kumbhartoli",
+          "files": [
+            "Survey_Amgaon_2/Kumbhartoli.geojson"
+          ]
+        },
+        {
+          "name": "Maharitola",
+          "files": [
+            "Survey_Amgaon_2/Maharitola.geojson"
+          ]
+        },
+        {
+          "name": "Makkitola",
+          "files": [
+            "Survey_Amgaon_2/Makkitola.geojson"
+          ]
+        },
+        {
+          "name": "Malni",
+          "files": [
+            "Survey_Amgaon_2/Malni.geojson"
+          ]
+        },
+        {
+          "name": "Manegaon",
+          "files": [
+            "Survey_Amgaon_2/Manegaon.geojson"
+          ]
+        },
+        {
+          "name": "Manekasa",
+          "files": [
+            "Survey_Amgaon_2/Manekasa.geojson"
+          ]
+        },
+        {
+          "name": "Marartola",
+          "files": [
+            "Survey_Amgaon_2/Marartola.geojson"
+          ]
+        },
+        {
+          "name": "Mohgaon",
+          "files": [
+            "Survey_Amgaon_2/Mohgaon.geojson"
+          ]
+        },
+        {
+          "name": "Mundipar",
+          "files": [
+            "Survey_Amgaon_2/Mundipar.geojson"
+          ]
+        },
+        {
+          "name": "Nangpura",
+          "files": [
+            "Survey_Amgaon_3/Nangpura.geojson"
+          ]
+        },
+        {
+          "name": "Nangtola",
+          "files": [
+            "Survey_Amgaon_3/Nangtola.geojson"
+          ]
+        },
+        {
+          "name": "Nansari",
+          "files": [
+            "Survey_Amgaon_3/Nansari.geojson"
+          ]
+        },
+        {
+          "name": "Navegaon",
+          "files": [
+            "Survey_Amgaon_3/Navegaon.geojson"
+          ]
+        },
+        {
+          "name": "Padampur",
+          "files": [
+            "Survey_Amgaon_3/Padampur.geojson"
+          ]
+        },
+        {
+          "name": "Pangaon",
+          "files": [
+            "Survey_Amgaon_3/Pangaon.geojson"
+          ]
+        },
+        {
+          "name": "Pauldawana",
+          "files": [
+            "Survey_Amgaon_3/Pauldawana.geojson"
+          ]
+        },
+        {
+          "name": "Pipartola",
+          "files": []
+        },
+        {
+          "name": "Ramatola",
+          "files": [
+            "Survey_Amgaon_3/Ramatola.geojson"
+          ]
+        },
+        {
+          "name": "Ramjitola",
+          "files": [
+            "Survey_Amgaon_3/Ramjitola.geojson"
+          ]
+        },
+        {
+          "name": "Risama (CT)",
+          "files": [
+            "Survey_Amgaon_3/Risama (CT).geojson"
+          ]
+        },
+        {
+          "name": "Sambhutola",
+          "files": [
+            "Survey_Amgaon_3/Sambhutola.geojson"
+          ]
+        },
+        {
+          "name": "Sarkartola",
+          "files": [
+            "Survey_Amgaon_3/Sarkartola.geojson"
+          ]
+        },
+        {
+          "name": "Sawangi",
+          "files": [
+            "Survey_Amgaon_3/Sawangi.geojson"
+          ]
+        },
+        {
+          "name": "Shioni",
+          "files": [
+            "Survey_Amgaon_3/Shioni.geojson"
+          ]
+        },
+        {
+          "name": "Shiontola",
+          "files": [
+            "Survey_Amgaon_3/Shiontola.geojson"
+          ]
+        },
+        {
+          "name": "Sitepar",
+          "files": [
+            "Survey_Amgaon_3/Sitepar.geojson"
+          ]
+        },
+        {
+          "name": "Sonekhari",
+          "files": [
+            "Survey_Amgaon_3/Sonekhari.geojson"
+          ]
+        },
+        {
+          "name": "Suplipar",
+          "files": [
+            "Survey_Amgaon_3/Suplipar.geojson"
+          ]
+        },
+        {
+          "name": "Surkuda",
+          "files": [
+            "Survey_Amgaon_3/Surkuda.geojson"
+          ]
+        },
+        {
+          "name": "Takari",
+          "files": [
+            "Survey_Amgaon_3/Takari.geojson"
+          ]
+        },
+        {
+          "name": "Tekari",
+          "files": [
+            "Survey_Amgaon_3/Tekari.geojson"
+          ]
+        },
+        {
+          "name": "Thana",
+          "files": [
+            "Survey_Amgaon_3/Thana.geojson"
+          ]
+        },
+        {
+          "name": "Thanatola",
+          "files": [
+            "Survey_Amgaon_3/Thanatola.geojson"
+          ]
+        },
+        {
+          "name": "Tigaon",
+          "files": [
+            "Survey_Amgaon_3/Tigaon.geojson"
+          ]
+        },
+        {
+          "name": "Waghdongari",
+          "files": [
+            "Survey_Amgaon_3/Waghdongari.geojson"
+          ]
+        },
+        {
+          "name": "Walad",
+          "files": [
+            "Survey_Amgaon_3/Walad.geojson"
+          ]
+        },
+        {
+          "name": "Yermada",
+          "files": [
+            "Survey_Amgaon_3/Yermada.geojson"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Arjuni Morgaon",
+      "villages": [
+        {
+          "name": "Ambhora",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Ambhora.geojson"
+          ]
+        },
+        {
+          "name": "Arattondi",
+          "files": []
+        },
+        {
+          "name": "Arjuni",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Arjuni.geojson"
+          ]
+        },
+        {
+          "name": "Arunnagar",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Arunnagar.geojson"
+          ]
+        },
+        {
+          "name": "Asoli",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Asoli.geojson"
+          ]
+        },
+        {
+          "name": "Bakati",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bakati.geojson"
+          ]
+        },
+        {
+          "name": "Barabhati",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Barabhati.geojson"
+          ]
+        },
+        {
+          "name": "Bhagi (Rithi)",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bhagi (Rithi).geojson"
+          ]
+        },
+        {
+          "name": "Bharnoli",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bharnoli.geojson"
+          ]
+        },
+        {
+          "name": "Bhiwakhidki",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bhiwakhidki.geojson"
+          ]
+        },
+        {
+          "name": "Bhursitola",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bhursitola.geojson"
+          ]
+        },
+        {
+          "name": "Bidtola",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bidtola.geojson"
+          ]
+        },
+        {
+          "name": "Bodra",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bodra.geojson"
+          ]
+        },
+        {
+          "name": "Bolade",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bolade.geojson"
+          ]
+        },
+        {
+          "name": "Bolde",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bolde.geojson"
+          ]
+        },
+        {
+          "name": "Bondgaon",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bondgaon.geojson"
+          ]
+        },
+        {
+          "name": "Bondgaon devi",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bondgaon devi.geojson"
+          ]
+        },
+        {
+          "name": "Bori",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bori.geojson"
+          ]
+        },
+        {
+          "name": "Bortekadi (Rithi)",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bortekadi (Rithi).geojson"
+          ]
+        },
+        {
+          "name": "Bortola",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Bortola.geojson"
+          ]
+        },
+        {
+          "name": "Budhewada",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Budhewada.geojson"
+          ]
+        },
+        {
+          "name": "Butai",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Butai.geojson"
+          ]
+        },
+        {
+          "name": "Chalana",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Chalana.geojson"
+          ]
+        },
+        {
+          "name": "Chalana Khodaka",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Chalana Khodaka.geojson"
+          ]
+        },
+        {
+          "name": "Chapti",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Chapti.geojson"
+          ]
+        },
+        {
+          "name": "Chicholi",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Chicholi.geojson"
+          ]
+        },
+        {
+          "name": "Chutiya",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Chutiya.geojson"
+          ]
+        },
+        {
+          "name": "Darregaon (R.H.V.)",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Darregaon (R.H.V.).geojson"
+          ]
+        },
+        {
+          "name": "Dewalgaon",
+          "files": []
+        },
+        {
+          "name": "Dhabetekadi",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Dhabetekadi.geojson"
+          ]
+        },
+        {
+          "name": "Dhabetekari",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Dhabetekari.geojson"
+          ]
+        },
+        {
+          "name": "Dhamditola",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Dhamditola.geojson"
+          ]
+        },
+        {
+          "name": "Dinkarnagar",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Dinkarnagar.geojson"
+          ]
+        },
+        {
+          "name": "Dobhana",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Dobhana.geojson"
+          ]
+        },
+        {
+          "name": "Doma",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Doma.geojson"
+          ]
+        },
+        {
+          "name": "Dongargaon",
+          "files": []
+        },
+        {
+          "name": "FOREST",
+          "files": [
+            "Survey_Arjuni Morgaon_1/FOREST.geojson"
+          ]
+        },
+        {
+          "name": "Gandhari",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Gandhari.geojson"
+          ]
+        },
+        {
+          "name": "Gangezari",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Gangezari.geojson"
+          ]
+        },
+        {
+          "name": "Gardanpur",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Gardanpur.geojson"
+          ]
+        },
+        {
+          "name": "Gawarra",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Gawarra.geojson"
+          ]
+        },
+        {
+          "name": "Ghatipalasagaon",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Ghatipalasagaon.geojson"
+          ]
+        },
+        {
+          "name": "Ghusobatola",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Ghusobatola.geojson"
+          ]
+        },
+        {
+          "name": "Gothangaon",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Gothangaon.geojson"
+          ]
+        },
+        {
+          "name": "Gournagar",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Gournagar.geojson"
+          ]
+        },
+        {
+          "name": "Gudhari",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Gudhari.geojson"
+          ]
+        },
+        {
+          "name": "Ilda",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Ilda.geojson"
+          ]
+        },
+        {
+          "name": "Inzori",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Inzori.geojson"
+          ]
+        },
+        {
+          "name": "Isapur",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Isapur.geojson"
+          ]
+        },
+        {
+          "name": "Itakheda",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Itakheda.geojson"
+          ]
+        },
+        {
+          "name": "Jabbarkheda",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Jabbarkheda.geojson"
+          ]
+        },
+        {
+          "name": "Jambhali",
+          "files": []
+        },
+        {
+          "name": "Janawa",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Janawa.geojson"
+          ]
+        },
+        {
+          "name": "Jarugata",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Jarugata.geojson"
+          ]
+        },
+        {
+          "name": "Junevani",
+          "files": [
+            "Survey_Arjuni Morgaon_1/Junevani.geojson"
+          ]
+        },
+        {
+          "name": "Kadholi",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Kadholi.geojson"
+          ]
+        },
+        {
+          "name": "Kalimati",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Kalimati.geojson"
+          ]
+        },
+        {
+          "name": "Kaneri",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Kaneri.geojson"
+          ]
+        },
+        {
+          "name": "Kanhalgaon",
+          "files": []
+        },
+        {
+          "name": "Kanholi",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Kanholi.geojson"
+          ]
+        },
+        {
+          "name": "Karadgaon",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Karadgaon.geojson"
+          ]
+        },
+        {
+          "name": "Karandali",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Karandali.geojson"
+          ]
+        },
+        {
+          "name": "Kasari (R.H.V.)",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Kasari (R.H.V.).geojson"
+          ]
+        },
+        {
+          "name": "Katgaon",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Katgaon.geojson"
+          ]
+        },
+        {
+          "name": "Kawatha",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Kawatha.geojson"
+          ]
+        },
+        {
+          "name": "Kelwad",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Kelwad.geojson"
+          ]
+        },
+        {
+          "name": "Keshori",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Keshori.geojson"
+          ]
+        },
+        {
+          "name": "Khadki",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Khadki.geojson"
+          ]
+        },
+        {
+          "name": "Khairi",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Khairi.geojson"
+          ]
+        },
+        {
+          "name": "Khambi",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Khambi.geojson"
+          ]
+        },
+        {
+          "name": "Khamkhurra",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Khamkhurra.geojson"
+          ]
+        },
+        {
+          "name": "Khokari",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Khokari.geojson"
+          ]
+        },
+        {
+          "name": "Kholda",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Kholda.geojson"
+          ]
+        },
+        {
+          "name": "Kholi",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Kholi.geojson"
+          ]
+        },
+        {
+          "name": "Kohalgaon",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Kohalgaon.geojson"
+          ]
+        },
+        {
+          "name": "Korambhi",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Korambhi.geojson"
+          ]
+        },
+        {
+          "name": "Korambhitola",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Korambhitola.geojson"
+          ]
+        },
+        {
+          "name": "Kudk (R.H.V.)",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Kudk (R.H.V.).geojson"
+          ]
+        },
+        {
+          "name": "Kumbhitola",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Kumbhitola.geojson"
+          ]
+        },
+        {
+          "name": "Mahagaon",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Mahagaon.geojson"
+          ]
+        },
+        {
+          "name": "Mahalgaon",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Mahalgaon.geojson"
+          ]
+        },
+        {
+          "name": "Mahuli",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Mahuli.geojson"
+          ]
+        },
+        {
+          "name": "Mahurkuda",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Mahurkuda.geojson"
+          ]
+        },
+        {
+          "name": "Malkanpur",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Malkanpur.geojson"
+          ]
+        },
+        {
+          "name": "Malkazari",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Malkazari.geojson"
+          ]
+        },
+        {
+          "name": "Mandokhal",
+          "files": []
+        },
+        {
+          "name": "Mohgaon (R.H.V.)",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Mohgaon (R.H.V.).geojson"
+          ]
+        },
+        {
+          "name": "Morgaon",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Morgaon.geojson"
+          ]
+        },
+        {
+          "name": "Mungali",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Mungali.geojson"
+          ]
+        },
+        {
+          "name": "Navnitpur",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Navnitpur.geojson"
+          ]
+        },
+        {
+          "name": "Nawegaon Bondh",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Nawegaon Bondh.geojson"
+          ]
+        },
+        {
+          "name": "Nilaj",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Nilaj.geojson"
+          ]
+        },
+        {
+          "name": "Nimgaon",
+          "files": []
+        },
+        {
+          "name": "Pandharwani(mal)",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Pandharwani(mal).geojson"
+          ]
+        },
+        {
+          "name": "Pandharwani(rai)",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Pandharwani(rai).geojson"
+          ]
+        },
+        {
+          "name": "Parastola",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Parastola.geojson"
+          ]
+        },
+        {
+          "name": "Parsodi(rai)",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Parsodi(rai).geojson"
+          ]
+        },
+        {
+          "name": "Pathari (Rithi)",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Pathari (Rithi).geojson"
+          ]
+        },
+        {
+          "name": "Pauni",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Pauni.geojson"
+          ]
+        },
+        {
+          "name": "Pimpalgaon",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Pimpalgaon.geojson"
+          ]
+        },
+        {
+          "name": "Pratapgad",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Pratapgad.geojson"
+          ]
+        },
+        {
+          "name": "Pushpanagar (a)",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Pushpanagar (a).geojson"
+          ]
+        },
+        {
+          "name": "Pushpanagar (b)",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Pushpanagar (b).geojson"
+          ]
+        },
+        {
+          "name": "Rajoli",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Rajoli.geojson"
+          ]
+        },
+        {
+          "name": "Ramghat",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Ramghat.geojson"
+          ]
+        },
+        {
+          "name": "Ramnagar",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Ramnagar.geojson"
+          ]
+        },
+        {
+          "name": "Rampuri",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Rampuri.geojson"
+          ]
+        },
+        {
+          "name": "Ranjitola (N.V.)",
+          "files": [
+            "Survey_Arjuni Morgaon_2/Ranjitola (N.V.).geojson"
+          ]
+        },
+        {
+          "name": "Saigaon",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Saigaon.geojson"
+          ]
+        },
+        {
+          "name": "Salai (R.H.V.)",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Salai (R.H.V.).geojson"
+          ]
+        },
+        {
+          "name": "Sanjaynagar",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Sanjaynagar.geojson"
+          ]
+        },
+        {
+          "name": "Sarandi",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Sarandi.geojson"
+          ]
+        },
+        {
+          "name": "Sawari",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Sawari.geojson"
+          ]
+        },
+        {
+          "name": "Sawartola",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Sawartola.geojson"
+          ]
+        },
+        {
+          "name": "Silezari",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Silezari.geojson"
+          ]
+        },
+        {
+          "name": "Silli",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Silli.geojson"
+          ]
+        },
+        {
+          "name": "Sindmarhan",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Sindmarhan.geojson"
+          ]
+        },
+        {
+          "name": "Siregaon",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Siregaon.geojson"
+          ]
+        },
+        {
+          "name": "Siroli",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Siroli.geojson"
+          ]
+        },
+        {
+          "name": "Somalpur",
+          "files": []
+        },
+        {
+          "name": "Sonegaon",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Sonegaon.geojson"
+          ]
+        },
+        {
+          "name": "Sukadi",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Sukadi.geojson"
+          ]
+        },
+        {
+          "name": "Surban",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Surban.geojson"
+          ]
+        },
+        {
+          "name": "Surgaon",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Surgaon.geojson"
+          ]
+        },
+        {
+          "name": "Surtoli (R.H.V.)",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Surtoli (R.H.V.).geojson"
+          ]
+        },
+        {
+          "name": "Tadgaon",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Tadgaon.geojson"
+          ]
+        },
+        {
+          "name": "Tavasikh",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Tavasikh.geojson"
+          ]
+        },
+        {
+          "name": "Tidka",
+          "files": []
+        },
+        {
+          "name": "Tirkhuri",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Tirkhuri.geojson"
+          ]
+        },
+        {
+          "name": "Tukum Narayan",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Tukum Narayan.geojson"
+          ]
+        },
+        {
+          "name": "Tumdimendha",
+          "files": []
+        },
+        {
+          "name": "Umari",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Umari.geojson"
+          ]
+        },
+        {
+          "name": "Umarpayali",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Umarpayali.geojson"
+          ]
+        },
+        {
+          "name": "Varvhi",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Varvhi.geojson"
+          ]
+        },
+        {
+          "name": "Vihirgaon Baradya",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Vihirgaon Baradya.geojson"
+          ]
+        },
+        {
+          "name": "Wadegaon",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Wadegaon.geojson"
+          ]
+        },
+        {
+          "name": "Wadegaon Bandya",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Wadegaon Bandya.geojson"
+          ]
+        },
+        {
+          "name": "Yegaon",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Yegaon.geojson"
+          ]
+        },
+        {
+          "name": "Yelodi",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Yelodi.geojson"
+          ]
+        },
+        {
+          "name": "Yerandi",
+          "files": []
+        },
+        {
+          "name": "Zarpada",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Zarpada.geojson"
+          ]
+        },
+        {
+          "name": "Zashinagar",
+          "files": [
+            "Survey_Arjuni Morgaon_3/Zashinagar.geojson"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Deori",
+      "villages": [
+        {
+          "name": "Akara (R.H.V.)",
+          "files": [
+            "Survey_Deori_1/Akara (R.H.V.).geojson"
+          ]
+        },
+        {
+          "name": "Alebedar",
+          "files": [
+            "Survey_Deori_1/Alebedar.geojson"
+          ]
+        },
+        {
+          "name": "Alewada",
+          "files": [
+            "Survey_Deori_1/Alewada.geojson"
+          ]
+        },
+        {
+          "name": "Alezari",
+          "files": [
+            "Survey_Deori_1/Alezari.geojson"
+          ]
+        },
+        {
+          "name": "Ambhora",
+          "files": [
+            "Survey_Deori_1/Ambhora.geojson"
+          ]
+        },
+        {
+          "name": "Amgaon",
+          "files": [
+            "Survey_Deori_1/Amgaon.geojson"
+          ]
+        },
+        {
+          "name": "Balapur",
+          "files": [
+            "Survey_Deori_1/Balapur.geojson"
+          ]
+        },
+        {
+          "name": "Belgaon",
+          "files": [
+            "Survey_Deori_1/Belgaon.geojson"
+          ]
+        },
+        {
+          "name": "Bhagi",
+          "files": []
+        },
+        {
+          "name": "Bhandari (R.H.V.)",
+          "files": [
+            "Survey_Deori_1/Bhandari (R.H.V.).geojson"
+          ]
+        },
+        {
+          "name": "Bharregaon",
+          "files": [
+            "Survey_Deori_1/Bharregaon.geojson"
+          ]
+        },
+        {
+          "name": "Bilargondi",
+          "files": [
+            "Survey_Deori_1/Bilargondi.geojson"
+          ]
+        },
+        {
+          "name": "Bodaldand",
+          "files": [
+            "Survey_Deori_1/Bodaldand.geojson"
+          ]
+        },
+        {
+          "name": "Bonde",
+          "files": [
+            "Survey_Deori_1/Bonde.geojson"
+          ]
+        },
+        {
+          "name": "Borgaon",
+          "files": []
+        },
+        {
+          "name": "Charbhata",
+          "files": []
+        },
+        {
+          "name": "Chhattartola",
+          "files": [
+            "Survey_Deori_1/Chhattartola.geojson"
+          ]
+        },
+        {
+          "name": "Chichewada",
+          "files": [
+            "Survey_Deori_1/Chichewada.geojson"
+          ]
+        },
+        {
+          "name": "Chichgad",
+          "files": [
+            "Survey_Deori_1/Chichgad.geojson"
+          ]
+        },
+        {
+          "name": "Chilhati",
+          "files": [
+            "Survey_Deori_1/Chilhati.geojson"
+          ]
+        },
+        {
+          "name": "Chipota",
+          "files": [
+            "Survey_Deori_1/Chipota.geojson"
+          ]
+        },
+        {
+          "name": "Chumali",
+          "files": [
+            "Survey_Deori_1/Chumali.geojson"
+          ]
+        },
+        {
+          "name": "Dawaki",
+          "files": [
+            "Survey_Deori_1/Dawaki.geojson"
+          ]
+        },
+        {
+          "name": "Deori (CT)",
+          "files": [
+            "Survey_Deori_1/Deori (CT).geojson"
+          ]
+        },
+        {
+          "name": "Dewalgaon",
+          "files": [
+            "Survey_Deori_1/Dewalgaon.geojson"
+          ]
+        },
+        {
+          "name": "Dewatola",
+          "files": [
+            "Survey_Deori_1/Dewatola.geojson"
+          ]
+        },
+        {
+          "name": "Dhamditola",
+          "files": []
+        },
+        {
+          "name": "Dhanori",
+          "files": [
+            "Survey_Deori_1/Dhanori.geojson"
+          ]
+        },
+        {
+          "name": "Dhawalkhedi",
+          "files": [
+            "Survey_Deori_1/Dhawalkhedi.geojson"
+          ]
+        },
+        {
+          "name": "Dhiwarintola",
+          "files": [
+            "Survey_Deori_1/Dhiwarintola.geojson"
+          ]
+        },
+        {
+          "name": "Dhobisarad",
+          "files": [
+            "Survey_Deori_1/Dhobisarad.geojson"
+          ]
+        },
+        {
+          "name": "Dhodhara",
+          "files": [
+            "Survey_Deori_1/Dhodhara.geojson"
+          ]
+        },
+        {
+          "name": "Dongargaon",
+          "files": []
+        },
+        {
+          "name": "Dongargaon (R.H.V.)",
+          "files": [
+            "Survey_Deori_1/Dongargaon (R.H.V.).geojson"
+          ]
+        },
+        {
+          "name": "FOREST",
+          "files": [
+            "Survey_Deori_1/FOREST.geojson"
+          ]
+        },
+        {
+          "name": "Fukkimeta",
+          "files": [
+            "Survey_Deori_1/Fukkimeta.geojson"
+          ]
+        },
+        {
+          "name": "Futana",
+          "files": [
+            "Survey_Deori_1/Futana.geojson"
+          ]
+        },
+        {
+          "name": "Gadegaon",
+          "files": [
+            "Survey_Deori_1/Gadegaon.geojson"
+          ]
+        },
+        {
+          "name": "Ganutola",
+          "files": [
+            "Survey_Deori_1/Ganutola.geojson"
+          ]
+        },
+        {
+          "name": "Garartola",
+          "files": [
+            "Survey_Deori_1/Garartola.geojson"
+          ]
+        },
+        {
+          "name": "Gawarra(rithi)",
+          "files": [
+            "Survey_Deori_1/Gawarra(rithi).geojson"
+          ]
+        },
+        {
+          "name": "Ghogara",
+          "files": [
+            "Survey_Deori_1/Ghogara.geojson"
+          ]
+        },
+        {
+          "name": "Ghonadi",
+          "files": [
+            "Survey_Deori_1/Ghonadi.geojson"
+          ]
+        },
+        {
+          "name": "Gotabodi",
+          "files": [
+            "Survey_Deori_1/Gotabodi.geojson"
+          ]
+        },
+        {
+          "name": "Haldi",
+          "files": [
+            "Survey_Deori_1/Haldi.geojson"
+          ]
+        },
+        {
+          "name": "Hardoli",
+          "files": [
+            "Survey_Deori_1/Hardoli.geojson"
+          ]
+        },
+        {
+          "name": "Istari",
+          "files": [
+            "Survey_Deori_1/Istari.geojson"
+          ]
+        },
+        {
+          "name": "Jamanapur",
+          "files": [
+            "Survey_Deori_1/Jamanapur.geojson"
+          ]
+        },
+        {
+          "name": "Jethabhawda",
+          "files": [
+            "Survey_Deori_1/Jethabhawda.geojson"
+          ]
+        },
+        {
+          "name": "Kadikasa",
+          "files": [
+            "Survey_Deori_1/Kadikasa.geojson"
+          ]
+        },
+        {
+          "name": "Kalchua",
+          "files": [
+            "Survey_Deori_1/Kalchua.geojson"
+          ]
+        },
+        {
+          "name": "Kanhalgaon",
+          "files": [
+            "Survey_Deori_1/Kanhalgaon.geojson"
+          ]
+        },
+        {
+          "name": "Kawalewada",
+          "files": [
+            "Survey_Deori_1/Kawalewada.geojson"
+          ]
+        },
+        {
+          "name": "Kesori",
+          "files": [
+            "Survey_Deori_1/Kesori.geojson"
+          ]
+        },
+        {
+          "name": "Khambkhura",
+          "files": [
+            "Survey_Deori_1/Khambkhura.geojson"
+          ]
+        },
+        {
+          "name": "Khamtalav",
+          "files": [
+            "Survey_Deori_1/Khamtalav.geojson"
+          ]
+        },
+        {
+          "name": "Kokodi",
+          "files": [
+            "Survey_Deori_1/Kokodi.geojson"
+          ]
+        },
+        {
+          "name": "Kosabi(kh)",
+          "files": [
+            "Survey_Deori_1/Kosabi(kh).geojson"
+          ]
+        },
+        {
+          "name": "Kosbi(bk)",
+          "files": [
+            "Survey_Deori_1/Kosbi(bk).geojson"
+          ]
+        },
+        {
+          "name": "Kotijambhora",
+          "files": [
+            "Survey_Deori_1/Kotijambhora.geojson"
+          ]
+        },
+        {
+          "name": "Kunabitola",
+          "files": [
+            "Survey_Deori_1/Kunabitola.geojson"
+          ]
+        },
+        {
+          "name": "Lendijob",
+          "files": [
+            "Survey_Deori_2/Lendijob.geojson"
+          ]
+        },
+        {
+          "name": "Lohara",
+          "files": [
+            "Survey_Deori_2/Lohara.geojson"
+          ]
+        },
+        {
+          "name": "Mahaka",
+          "files": [
+            "Survey_Deori_2/Mahaka.geojson"
+          ]
+        },
+        {
+          "name": "Makardhokada",
+          "files": [
+            "Survey_Deori_2/Makardhokada.geojson"
+          ]
+        },
+        {
+          "name": "Malharbodi",
+          "files": [
+            "Survey_Deori_2/Malharbodi.geojson"
+          ]
+        },
+        {
+          "name": "Malkazari",
+          "files": [
+            "Survey_Deori_2/Malkazari.geojson"
+          ]
+        },
+        {
+          "name": "Mangardoh",
+          "files": [
+            "Survey_Deori_2/Mangardoh.geojson"
+          ]
+        },
+        {
+          "name": "Maramjob",
+          "files": [
+            "Survey_Deori_2/Maramjob.geojson"
+          ]
+        },
+        {
+          "name": "Masulkasa",
+          "files": [
+            "Survey_Deori_2/Masulkasa.geojson"
+          ]
+        },
+        {
+          "name": "Masurbhowda",
+          "files": [
+            "Survey_Deori_2/Masurbhowda.geojson"
+          ]
+        },
+        {
+          "name": "Mehatakheda",
+          "files": [
+            "Survey_Deori_2/Mehatakheda.geojson"
+          ]
+        },
+        {
+          "name": "Mhaisuli",
+          "files": [
+            "Survey_Deori_2/Mhaisuli.geojson"
+          ]
+        },
+        {
+          "name": "Mispiri",
+          "files": [
+            "Survey_Deori_2/Mispiri.geojson"
+          ]
+        },
+        {
+          "name": "Mohandi",
+          "files": [
+            "Survey_Deori_2/Mohandi.geojson"
+          ]
+        },
+        {
+          "name": "Mohantola",
+          "files": [
+            "Survey_Deori_2/Mohantola.geojson"
+          ]
+        },
+        {
+          "name": "Mohgaon",
+          "files": [
+            "Survey_Deori_2/Mohgaon.geojson"
+          ]
+        },
+        {
+          "name": "Mulla",
+          "files": [
+            "Survey_Deori_2/Mulla.geojson"
+          ]
+        },
+        {
+          "name": "Mundipar",
+          "files": [
+            "Survey_Deori_2/Mundipar.geojson"
+          ]
+        },
+        {
+          "name": "Murdoli",
+          "files": [
+            "Survey_Deori_2/Murdoli.geojson"
+          ]
+        },
+        {
+          "name": "Murmadi",
+          "files": [
+            "Survey_Deori_2/Murmadi.geojson"
+          ]
+        },
+        {
+          "name": "Murmadi(rithi)",
+          "files": [
+            "Survey_Deori_2/Murmadi(rithi).geojson"
+          ]
+        },
+        {
+          "name": "Murpar",
+          "files": []
+        },
+        {
+          "name": "Murpar Rithi",
+          "files": [
+            "Survey_Deori_2/Murpar Rithi.geojson"
+          ]
+        },
+        {
+          "name": "Nakati",
+          "files": [
+            "Survey_Deori_2/Nakati.geojson"
+          ]
+        },
+        {
+          "name": "Nilaj",
+          "files": [
+            "Survey_Deori_2/Nilaj.geojson"
+          ]
+        },
+        {
+          "name": "Owara",
+          "files": [
+            "Survey_Deori_2/Owara.geojson"
+          ]
+        },
+        {
+          "name": "Padampur",
+          "files": []
+        },
+        {
+          "name": "Palandur",
+          "files": [
+            "Survey_Deori_2/Palandur.geojson"
+          ]
+        },
+        {
+          "name": "Palangaon",
+          "files": [
+            "Survey_Deori_2/Palangaon.geojson"
+          ]
+        },
+        {
+          "name": "Palasgaon",
+          "files": [
+            "Survey_Deori_2/Palasgaon.geojson"
+          ]
+        },
+        {
+          "name": "Pandharpur",
+          "files": [
+            "Survey_Deori_2/Pandharpur.geojson"
+          ]
+        },
+        {
+          "name": "Pandharwani",
+          "files": [
+            "Survey_Deori_2/Pandharwani.geojson"
+          ]
+        },
+        {
+          "name": "Parsodi",
+          "files": [
+            "Survey_Deori_2/Parsodi.geojson"
+          ]
+        },
+        {
+          "name": "Paud Dawan",
+          "files": [
+            "Survey_Deori_2/Paud Dawan.geojson"
+          ]
+        },
+        {
+          "name": "Paulzola",
+          "files": [
+            "Survey_Deori_2/Paulzola.geojson"
+          ]
+        },
+        {
+          "name": "Pindakepar",
+          "files": []
+        },
+        {
+          "name": "Piparkhari",
+          "files": [
+            "Survey_Deori_2/Piparkhari.geojson"
+          ]
+        },
+        {
+          "name": "Pouni (rithi)",
+          "files": [
+            "Survey_Deori_2/Pouni (rithi).geojson"
+          ]
+        },
+        {
+          "name": "Purada",
+          "files": [
+            "Survey_Deori_2/Purada.geojson"
+          ]
+        },
+        {
+          "name": "Rajamdongari",
+          "files": [
+            "Survey_Deori_2/Rajamdongari.geojson"
+          ]
+        },
+        {
+          "name": "Rehali",
+          "files": [
+            "Survey_Deori_2/Rehali.geojson"
+          ]
+        },
+        {
+          "name": "Ropa",
+          "files": [
+            "Survey_Deori_2/Ropa.geojson"
+          ]
+        },
+        {
+          "name": "Salai",
+          "files": [
+            "Survey_Deori_3/Salai.geojson"
+          ]
+        },
+        {
+          "name": "Salegaon",
+          "files": [
+            "Survey_Deori_3/Salegaon.geojson"
+          ]
+        },
+        {
+          "name": "Saoli",
+          "files": [
+            "Survey_Deori_3/Saoli.geojson"
+          ]
+        },
+        {
+          "name": "Sarregaon",
+          "files": [
+            "Survey_Deori_3/Sarregaon.geojson"
+          ]
+        },
+        {
+          "name": "Serpar",
+          "files": [
+            "Survey_Deori_3/Serpar.geojson"
+          ]
+        },
+        {
+          "name": "Shedepar",
+          "files": [
+            "Survey_Deori_3/Shedepar.geojson"
+          ]
+        },
+        {
+          "name": "Silapur",
+          "files": [
+            "Survey_Deori_3/Silapur.geojson"
+          ]
+        },
+        {
+          "name": "Sindibirri",
+          "files": [
+            "Survey_Deori_3/Sindibirri.geojson"
+          ]
+        },
+        {
+          "name": "Singandoh",
+          "files": [
+            "Survey_Deori_3/Singandoh.geojson"
+          ]
+        },
+        {
+          "name": "Sirpur",
+          "files": []
+        },
+        {
+          "name": "Subraytola",
+          "files": [
+            "Survey_Deori_3/Subraytola.geojson"
+          ]
+        },
+        {
+          "name": "Sukali",
+          "files": [
+            "Survey_Deori_3/Sukali.geojson"
+          ]
+        },
+        {
+          "name": "Sundari",
+          "files": [
+            "Survey_Deori_3/Sundari.geojson"
+          ]
+        },
+        {
+          "name": "Surtoli",
+          "files": [
+            "Survey_Deori_3/Surtoli.geojson"
+          ]
+        },
+        {
+          "name": "Tekabedar",
+          "files": [
+            "Survey_Deori_3/Tekabedar.geojson"
+          ]
+        },
+        {
+          "name": "Toyagondi",
+          "files": [
+            "Survey_Deori_3/Toyagondi.geojson"
+          ]
+        },
+        {
+          "name": "Tumadikasa",
+          "files": [
+            "Survey_Deori_3/Tumadikasa.geojson"
+          ]
+        },
+        {
+          "name": "Uchepur",
+          "files": [
+            "Survey_Deori_3/Uchepur.geojson"
+          ]
+        },
+        {
+          "name": "Wadegaon",
+          "files": [
+            "Survey_Deori_3/Wadegaon.geojson"
+          ]
+        },
+        {
+          "name": "Wadekasa",
+          "files": [
+            "Survey_Deori_3/Wadekasa.geojson"
+          ]
+        },
+        {
+          "name": "Wandhara",
+          "files": [
+            "Survey_Deori_3/Wandhara.geojson"
+          ]
+        },
+        {
+          "name": "Wasani",
+          "files": [
+            "Survey_Deori_3/Wasani.geojson"
+          ]
+        },
+        {
+          "name": "Yedmagondi",
+          "files": [
+            "Survey_Deori_3/Yedmagondi.geojson"
+          ]
+        },
+        {
+          "name": "Zunzaritola",
+          "files": [
+            "Survey_Deori_3/Zunzaritola.geojson"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gondiya",
+      "villages": [
+        {
+          "name": "Aasoli",
+          "files": [
+            "Survey_Gondiya_1/Aasoli.geojson"
+          ]
+        },
+        {
+          "name": "Adashi",
+          "files": [
+            "Survey_Gondiya_1/Adashi.geojson"
+          ]
+        },
+        {
+          "name": "Ambhora",
+          "files": [
+            "Survey_Gondiya_1/Ambhora.geojson"
+          ]
+        },
+        {
+          "name": "Arjuni",
+          "files": [
+            "Survey_Gondiya_1/Arjuni.geojson"
+          ]
+        },
+        {
+          "name": "Badegaon",
+          "files": [
+            "Survey_Gondiya_1/Badegaon.geojson"
+          ]
+        },
+        {
+          "name": "Bagholi",
+          "files": [
+            "Survey_Gondiya_1/Bagholi.geojson"
+          ]
+        },
+        {
+          "name": "Bajartola",
+          "files": [
+            "Survey_Gondiya_1/Bajartola.geojson"
+          ]
+        },
+        {
+          "name": "Balamatola",
+          "files": [
+            "Survey_Gondiya_1/Balamatola.geojson"
+          ]
+        },
+        {
+          "name": "Banathar",
+          "files": [
+            "Survey_Gondiya_1/Banathar.geojson"
+          ]
+        },
+        {
+          "name": "Barbaspura",
+          "files": [
+            "Survey_Gondiya_1/Barbaspura.geojson"
+          ]
+        },
+        {
+          "name": "Batana",
+          "files": [
+            "Survey_Gondiya_1/Batana.geojson"
+          ]
+        },
+        {
+          "name": "Bhadutola",
+          "files": [
+            "Survey_Gondiya_1/Bhadutola.geojson"
+          ]
+        },
+        {
+          "name": "Bhadyatola",
+          "files": [
+            "Survey_Gondiya_1/Bhadyatola.geojson"
+          ]
+        },
+        {
+          "name": "Bhagwattola",
+          "files": [
+            "Survey_Gondiya_1/Bhagwattola.geojson"
+          ]
+        },
+        {
+          "name": "Bhanpur",
+          "files": [
+            "Survey_Gondiya_1/Bhanpur.geojson"
+          ]
+        },
+        {
+          "name": "Bijaitola",
+          "files": [
+            "Survey_Gondiya_1/Bijaitola.geojson"
+          ]
+        },
+        {
+          "name": "Birsi",
+          "files": []
+        },
+        {
+          "name": "Birsola",
+          "files": [
+            "Survey_Gondiya_1/Birsola.geojson"
+          ]
+        },
+        {
+          "name": "Brahmantola",
+          "files": [
+            "Survey_Gondiya_1/Brahmantola.geojson"
+          ]
+        },
+        {
+          "name": "Chandanitola",
+          "files": [
+            "Survey_Gondiya_1/Chandanitola.geojson"
+          ]
+        },
+        {
+          "name": "Changera",
+          "files": [
+            "Survey_Gondiya_1/Changera.geojson"
+          ]
+        },
+        {
+          "name": "Chargaon",
+          "files": [
+            "Survey_Gondiya_1/Chargaon.geojson"
+          ]
+        },
+        {
+          "name": "Chhipiya",
+          "files": [
+            "Survey_Gondiya_1/Chhipiya.geojson"
+          ]
+        },
+        {
+          "name": "Chichtola",
+          "files": [
+            "Survey_Gondiya_1/Chichtola.geojson"
+          ]
+        },
+        {
+          "name": "Chiramantola",
+          "files": [
+            "Survey_Gondiya_1/Chiramantola.geojson"
+          ]
+        },
+        {
+          "name": "Chulod",
+          "files": [
+            "Survey_Gondiya_1/Chulod.geojson"
+          ]
+        },
+        {
+          "name": "Chutiya",
+          "files": [
+            "Survey_Gondiya_1/Chutiya.geojson"
+          ]
+        },
+        {
+          "name": "Dagotola",
+          "files": [
+            "Survey_Gondiya_1/Dagotola.geojson"
+          ]
+        },
+        {
+          "name": "Dandegaon",
+          "files": [
+            "Survey_Gondiya_1/Dandegaon.geojson"
+          ]
+        },
+        {
+          "name": "Dangorli",
+          "files": [
+            "Survey_Gondiya_1/Dangorli.geojson"
+          ]
+        },
+        {
+          "name": "Dasgaon Bk.",
+          "files": [
+            "Survey_Gondiya_2/Dasgaon Bk.geojson"
+          ]
+        },
+        {
+          "name": "Dasgaon Kh.",
+          "files": [
+            "Survey_Gondiya_2/Dasgaon Kh.geojson"
+          ]
+        },
+        {
+          "name": "Datora",
+          "files": [
+            "Survey_Gondiya_2/Datora.geojson"
+          ]
+        },
+        {
+          "name": "Dawaniwada",
+          "files": [
+            "Survey_Gondiya_2/Dawaniwada.geojson"
+          ]
+        },
+        {
+          "name": "Deori",
+          "files": [
+            "Survey_Gondiya_2/Deori.geojson"
+          ]
+        },
+        {
+          "name": "Deutola",
+          "files": [
+            "Survey_Gondiya_2/Deutola.geojson"
+          ]
+        },
+        {
+          "name": "Dhakni",
+          "files": [
+            "Survey_Gondiya_2/Dhakni.geojson"
+          ]
+        },
+        {
+          "name": "Dhamangaon",
+          "files": [
+            "Survey_Gondiya_2/Dhamangaon.geojson"
+          ]
+        },
+        {
+          "name": "Dhamnewada",
+          "files": [
+            "Survey_Gondiya_2/Dhamnewada.geojson"
+          ]
+        },
+        {
+          "name": "Dhapewada",
+          "files": [
+            "Survey_Gondiya_2/Dhapewada.geojson"
+          ]
+        },
+        {
+          "name": "Dongargaon",
+          "files": [
+            "Survey_Gondiya_2/Dongargaon.geojson"
+          ]
+        },
+        {
+          "name": "Ekodi",
+          "files": [
+            "Survey_Gondiya_2/Ekodi.geojson"
+          ]
+        },
+        {
+          "name": "Fattepur",
+          "files": [
+            "Survey_Gondiya_2/Fattepur.geojson"
+          ]
+        },
+        {
+          "name": "Fulchur (CT)",
+          "files": [
+            "Survey_Gondiya_2/Fulchur (CT).geojson"
+          ]
+        },
+        {
+          "name": "Fulchur Tola",
+          "files": [
+            "Survey_Gondiya_2/Fulchur Tola.geojson"
+          ]
+        },
+        {
+          "name": "Gangazari",
+          "files": [
+            "Survey_Gondiya_2/Gangazari.geojson"
+          ]
+        },
+        {
+          "name": "Garra Bk.",
+          "files": [
+            "Survey_Gondiya_2/Garra Bk.geojson"
+          ]
+        },
+        {
+          "name": "Garra Kh.",
+          "files": [
+            "Survey_Gondiya_2/Garra Kh.geojson"
+          ]
+        },
+        {
+          "name": "Ghiwari",
+          "files": [
+            "Survey_Gondiya_2/Ghiwari.geojson"
+          ]
+        },
+        {
+          "name": "Girola",
+          "files": [
+            "Survey_Gondiya_2/Girola.geojson"
+          ]
+        },
+        {
+          "name": "Gondi Tola",
+          "files": []
+        },
+        {
+          "name": "Gondiya (M Cl)",
+          "files": [
+            "Survey_Gondiya_2/Gondiya (M Cl).geojson"
+          ]
+        },
+        {
+          "name": "Gudama",
+          "files": [
+            "Survey_Gondiya_2/Gudama.geojson"
+          ]
+        },
+        {
+          "name": "Halbi Tola",
+          "files": []
+        },
+        {
+          "name": "Hiwara",
+          "files": [
+            "Survey_Gondiya_2/Hiwara.geojson"
+          ]
+        },
+        {
+          "name": "Irri",
+          "files": [
+            "Survey_Gondiya_2/Irri.geojson"
+          ]
+        },
+        {
+          "name": "Jabbar Tola",
+          "files": [
+            "Survey_Gondiya_2/Jabbar Tola.geojson"
+          ]
+        },
+        {
+          "name": "Jagantola",
+          "files": [
+            "Survey_Gondiya_2/Jagantola.geojson"
+          ]
+        },
+        {
+          "name": "Jartal",
+          "files": [
+            "Survey_Gondiya_2/Jartal.geojson"
+          ]
+        },
+        {
+          "name": "Jirutola",
+          "files": [
+            "Survey_Gondiya_2/Jirutola.geojson"
+          ]
+        },
+        {
+          "name": "Junewani",
+          "files": [
+            "Survey_Gondiya_2/Junewani.geojson"
+          ]
+        },
+        {
+          "name": "Kalar Tola",
+          "files": [
+            "Survey_Gondiya_3/Kalar Tola.geojson"
+          ]
+        },
+        {
+          "name": "Kamtha",
+          "files": [
+            "Survey_Gondiya_3/Kamtha.geojson"
+          ]
+        },
+        {
+          "name": "Kanhartola",
+          "files": []
+        },
+        {
+          "name": "Karanja",
+          "files": [
+            "Survey_Gondiya_3/Karanja.geojson"
+          ]
+        },
+        {
+          "name": "Karutola",
+          "files": [
+            "Survey_Gondiya_3/Karutola.geojson"
+          ]
+        },
+        {
+          "name": "Kasa",
+          "files": [
+            "Survey_Gondiya_3/Kasa.geojson"
+          ]
+        },
+        {
+          "name": "Katang Tola",
+          "files": []
+        },
+        {
+          "name": "Katangi Kala (Ct)",
+          "files": [
+            "Survey_Gondiya_3/Katangi Kala (Ct).geojson"
+          ]
+        },
+        {
+          "name": "Kati",
+          "files": [
+            "Survey_Gondiya_3/Kati.geojson"
+          ]
+        },
+        {
+          "name": "Khalbanda",
+          "files": [
+            "Survey_Gondiya_3/Khalbanda.geojson"
+          ]
+        },
+        {
+          "name": "Khamari (CT)",
+          "files": [
+            "Survey_Gondiya_3/Khamari (CT).geojson"
+          ]
+        },
+        {
+          "name": "Kharra",
+          "files": [
+            "Survey_Gondiya_3/Kharra.geojson"
+          ]
+        },
+        {
+          "name": "Khatitola",
+          "files": [
+            "Survey_Gondiya_3/Khatitola.geojson"
+          ]
+        },
+        {
+          "name": "Khatiya",
+          "files": [
+            "Survey_Gondiya_3/Khatiya.geojson"
+          ]
+        },
+        {
+          "name": "Kidangipar",
+          "files": [
+            "Survey_Gondiya_3/Kidangipar.geojson"
+          ]
+        },
+        {
+          "name": "Kinhi",
+          "files": [
+            "Survey_Gondiya_3/Kinhi.geojson"
+          ]
+        },
+        {
+          "name": "Kochewahi",
+          "files": [
+            "Survey_Gondiya_3/Kochewahi.geojson"
+          ]
+        },
+        {
+          "name": "Kohka",
+          "files": [
+            "Survey_Gondiya_3/Kohka.geojson"
+          ]
+        },
+        {
+          "name": "Korani",
+          "files": [
+            "Survey_Gondiya_3/Korani.geojson"
+          ]
+        },
+        {
+          "name": "Kudwa (Ct)",
+          "files": [
+            "Survey_Gondiya_3/Kudwa (Ct).geojson"
+          ]
+        },
+        {
+          "name": "Lahitola",
+          "files": [
+            "Survey_Gondiya_3/Lahitola.geojson"
+          ]
+        },
+        {
+          "name": "Lamba Tola",
+          "files": [
+            "Survey_Gondiya_3/Lamba Tola.geojson"
+          ]
+        },
+        {
+          "name": "Lodhi Tola",
+          "files": [
+            "Survey_Gondiya_3/Lodhitola.geojson"
+          ]
+        },
+        {
+          "name": "Lohara",
+          "files": [
+            "Survey_Gondiya_3/Lohara.geojson"
+          ]
+        },
+        {
+          "name": "Mahalgaon",
+          "files": [
+            "Survey_Gondiya_4/Mahalgaon.geojson"
+          ]
+        },
+        {
+          "name": "Majitpur",
+          "files": [
+            "Survey_Gondiya_4/Majitpur.geojson"
+          ]
+        },
+        {
+          "name": "Makadi",
+          "files": [
+            "Survey_Gondiya_4/Makadi.geojson"
+          ]
+        },
+        {
+          "name": "Marartola",
+          "files": []
+        },
+        {
+          "name": "Mogarra",
+          "files": [
+            "Survey_Gondiya_4/Mogarra.geojson"
+          ]
+        },
+        {
+          "name": "Morwahi",
+          "files": [
+            "Survey_Gondiya_4/Morwahi.geojson"
+          ]
+        },
+        {
+          "name": "Mundipar",
+          "files": []
+        },
+        {
+          "name": "Murdada",
+          "files": [
+            "Survey_Gondiya_4/Murdada.geojson"
+          ]
+        },
+        {
+          "name": "Murpar",
+          "files": [
+            "Survey_Gondiya_4/Murpar.geojson"
+          ]
+        },
+        {
+          "name": "Nagara",
+          "files": [
+            "Survey_Gondiya_4/Nagara.geojson"
+          ]
+        },
+        {
+          "name": "Nangpura Murri",
+          "files": [
+            "Survey_Gondiya_4/Nangpura Murri.geojson"
+          ]
+        },
+        {
+          "name": "Navargaon kala",
+          "files": [
+            "Survey_Gondiya_4/Navargaon kala.geojson"
+          ]
+        },
+        {
+          "name": "Navegaon",
+          "files": [
+            "Survey_Gondiya_4/Navegaon.geojson"
+          ]
+        },
+        {
+          "name": "Nawa Tola",
+          "files": [
+            "Survey_Gondiya_4/Nawa Tola.geojson"
+          ]
+        },
+        {
+          "name": "Nawargaon Kh.",
+          "files": [
+            "Survey_Gondiya_4/Nawargaon Kh.geojson"
+          ]
+        },
+        {
+          "name": "Nawegaon",
+          "files": [
+            "Survey_Gondiya_4/Nawegaon.geojson"
+          ]
+        },
+        {
+          "name": "Nila Gondi",
+          "files": [
+            "Survey_Gondiya_4/Nila Gondi.geojson"
+          ]
+        },
+        {
+          "name": "Nilaj",
+          "files": [
+            "Survey_Gondiya_4/Nilaj.geojson"
+          ]
+        },
+        {
+          "name": "Pandharabodi",
+          "files": [
+            "Survey_Gondiya_4/Pandharabodi.geojson"
+          ]
+        },
+        {
+          "name": "Pangadi",
+          "files": [
+            "Survey_Gondiya_4/Pangadi.geojson"
+          ]
+        },
+        {
+          "name": "Panjara",
+          "files": [
+            "Survey_Gondiya_4/Panjara.geojson"
+          ]
+        },
+        {
+          "name": "Paraswada",
+          "files": [
+            "Survey_Gondiya_4/Paraswada.geojson"
+          ]
+        },
+        {
+          "name": "Pardi Bandha",
+          "files": [
+            "Survey_Gondiya_4/Pardi Bandha.geojson"
+          ]
+        },
+        {
+          "name": "Pindakepar",
+          "files": [
+            "Survey_Gondiya_4/Pindakepar.geojson"
+          ]
+        },
+        {
+          "name": "Pindkepartola",
+          "files": [
+            "Survey_Gondiya_4/Pindkepartola.geojson"
+          ]
+        },
+        {
+          "name": "Pipartola",
+          "files": []
+        },
+        {
+          "name": "Polatola",
+          "files": [
+            "Survey_Gondiya_4/Polatola.geojson"
+          ]
+        },
+        {
+          "name": "Powaritola",
+          "files": [
+            "Survey_Gondiya_4/Powaritola.geojson"
+          ]
+        },
+        {
+          "name": "Pujaritola",
+          "files": [
+            "Survey_Gondiya_5/Pujaritola.geojson"
+          ]
+        },
+        {
+          "name": "Raipur",
+          "files": [
+            "Survey_Gondiya_5/Raipur.geojson"
+          ]
+        },
+        {
+          "name": "Rajegaon",
+          "files": [
+            "Survey_Gondiya_5/Rajegaon.geojson"
+          ]
+        },
+        {
+          "name": "Rampuri",
+          "files": [
+            "Survey_Gondiya_5/Rampuri.geojson"
+          ]
+        },
+        {
+          "name": "Rapewada",
+          "files": [
+            "Survey_Gondiya_5/Rapewada.geojson"
+          ]
+        },
+        {
+          "name": "Ratnara",
+          "files": [
+            "Survey_Gondiya_5/Ratnara.geojson"
+          ]
+        },
+        {
+          "name": "Rawanwadi",
+          "files": [
+            "Survey_Gondiya_5/Rawanwadi.geojson"
+          ]
+        },
+        {
+          "name": "Sahespur",
+          "files": [
+            "Survey_Gondiya_5/Sahespur.geojson"
+          ]
+        },
+        {
+          "name": "Sai Tola",
+          "files": [
+            "Survey_Gondiya_5/Sai Tola.geojson"
+          ]
+        },
+        {
+          "name": "Sangrampur (Rithi)",
+          "files": [
+            "Survey_Gondiya_5/Sangrampur (Rithi).geojson"
+          ]
+        },
+        {
+          "name": "Satona",
+          "files": [
+            "Survey_Gondiya_5/Satona.geojson"
+          ]
+        },
+        {
+          "name": "Sawari",
+          "files": [
+            "Survey_Gondiya_5/Sawari.geojson"
+          ]
+        },
+        {
+          "name": "Sejgaon",
+          "files": [
+            "Survey_Gondiya_5/Sejgaon.geojson"
+          ]
+        },
+        {
+          "name": "Serkatola",
+          "files": [
+            "Survey_Gondiya_5/Serkatola.geojson"
+          ]
+        },
+        {
+          "name": "Shirpur",
+          "files": [
+            "Survey_Gondiya_5/Shirpur.geojson"
+          ]
+        },
+        {
+          "name": "Shivani",
+          "files": [
+            "Survey_Gondiya_5/Shivani.geojson"
+          ]
+        },
+        {
+          "name": "Sonpuri",
+          "files": [
+            "Survey_Gondiya_5/Sonpuri.geojson"
+          ]
+        },
+        {
+          "name": "Sonvihari",
+          "files": [
+            "Survey_Gondiya_5/Sonvihari.geojson"
+          ]
+        },
+        {
+          "name": "Tanda",
+          "files": [
+            "Survey_Gondiya_5/Tanda.geojson"
+          ]
+        },
+        {
+          "name": "Tedhava",
+          "files": [
+            "Survey_Gondiya_5/Tedhava.geojson"
+          ]
+        },
+        {
+          "name": "Temni",
+          "files": [
+            "Survey_Gondiya_5/Temni.geojson"
+          ]
+        },
+        {
+          "name": "Tikayatpur",
+          "files": [
+            "Survey_Gondiya_5/Tikayatpur.geojson"
+          ]
+        },
+        {
+          "name": "Tumkheda Kh.",
+          "files": [
+            "Survey_Gondiya_5/Tumkheda Kh.geojson"
+          ]
+        },
+        {
+          "name": "Umari",
+          "files": [
+            "Survey_Gondiya_5/Umari.geojson"
+          ]
+        },
+        {
+          "name": "Wadad",
+          "files": [
+            "Survey_Gondiya_5/Wadad.geojson"
+          ]
+        },
+        {
+          "name": "Wazitola (N.V.)",
+          "files": [
+            "Survey_Gondiya_5/Wazitola (N.V.).geojson"
+          ]
+        },
+        {
+          "name": "Zadutola",
+          "files": [
+            "Survey_Gondiya_5/Zadutola.geojson"
+          ]
+        },
+        {
+          "name": "Zilmili",
+          "files": [
+            "Survey_Gondiya_5/Zilmili.geojson"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Goregaon",
+      "villages": [
+        {
+          "name": "Akotola",
+          "files": [
+            "Survey_Goregaon_1/Akotola.geojson"
+          ]
+        },
+        {
+          "name": "Alebedar",
+          "files": [
+            "Survey_Goregaon_1/Alebedar.geojson"
+          ]
+        },
+        {
+          "name": "Ambetalao",
+          "files": [
+            "Survey_Goregaon_1/Ambetalao.geojson"
+          ]
+        },
+        {
+          "name": "Asalpani",
+          "files": [
+            "Survey_Goregaon_1/Asalpani.geojson"
+          ]
+        },
+        {
+          "name": "Babai",
+          "files": [
+            "Survey_Goregaon_1/Babai.geojson"
+          ]
+        },
+        {
+          "name": "Bagadbandh",
+          "files": [
+            "Survey_Goregaon_1/Bagadbandh.geojson"
+          ]
+        },
+        {
+          "name": "Bagholi",
+          "files": [
+            "Survey_Goregaon_1/Bagholi.geojson"
+          ]
+        },
+        {
+          "name": "Bajartola",
+          "files": [
+            "Survey_Goregaon_1/Bajartola.geojson"
+          ]
+        },
+        {
+          "name": "Bamhani",
+          "files": [
+            "Survey_Goregaon_1/Bamhani.geojson"
+          ]
+        },
+        {
+          "name": "Bhadanga",
+          "files": [
+            "Survey_Goregaon_1/Bhadanga.geojson"
+          ]
+        },
+        {
+          "name": "Bodunda",
+          "files": [
+            "Survey_Goregaon_1/Bodunda.geojson"
+          ]
+        },
+        {
+          "name": "Borgaon",
+          "files": [
+            "Survey_Goregaon_1/Borgaon.geojson"
+          ]
+        },
+        {
+          "name": "Bote",
+          "files": [
+            "Survey_Goregaon_1/Bote.geojson"
+          ]
+        },
+        {
+          "name": "Chanditola",
+          "files": [
+            "Survey_Goregaon_2/Chanditola.geojson"
+          ]
+        },
+        {
+          "name": "Changotola",
+          "files": [
+            "Survey_Goregaon_2/Changotola.geojson"
+          ]
+        },
+        {
+          "name": "Chichgaon",
+          "files": [
+            "Survey_Goregaon_2/Chichgaon.geojson"
+          ]
+        },
+        {
+          "name": "Chichgaontola",
+          "files": [
+            "Survey_Goregaon_2/Chichgaontola.geojson"
+          ]
+        },
+        {
+          "name": "Chichtola",
+          "files": [
+            "Survey_Goregaon_2/Chichtola.geojson"
+          ]
+        },
+        {
+          "name": "Chilhati",
+          "files": [
+            "Survey_Goregaon_2/Chilhati.geojson"
+          ]
+        },
+        {
+          "name": "Chopa",
+          "files": [
+            "Survey_Goregaon_2/Chopa.geojson"
+          ]
+        },
+        {
+          "name": "Dawdipar",
+          "files": [
+            "Survey_Goregaon_2/Dawdipar.geojson"
+          ]
+        },
+        {
+          "name": "Dawwa",
+          "files": [
+            "Survey_Goregaon_2/Dawwa.geojson"
+          ]
+        },
+        {
+          "name": "Deutola",
+          "files": [
+            "Survey_Goregaon_2/Deutola.geojson"
+          ]
+        },
+        {
+          "name": "Dhanutola",
+          "files": [
+            "Survey_Goregaon_2/Dhanutola.geojson"
+          ]
+        },
+        {
+          "name": "Dhundatola",
+          "files": [
+            "Survey_Goregaon_2/Dhundatola.geojson"
+          ]
+        },
+        {
+          "name": "Dongarutola",
+          "files": [
+            "Survey_Goregaon_2/Dongarutola.geojson"
+          ]
+        },
+        {
+          "name": "Gahalatola",
+          "files": [
+            "Survey_Goregaon_2/Gahalatola.geojson"
+          ]
+        },
+        {
+          "name": "Gankhaira",
+          "files": [
+            "Survey_Goregaon_2/Gankhaira.geojson"
+          ]
+        },
+        {
+          "name": "Garada",
+          "files": [
+            "Survey_Goregaon_2/Garada.geojson"
+          ]
+        },
+        {
+          "name": "Gawaritola",
+          "files": [
+            "Survey_Goregaon_2/Gawaritola.geojson"
+          ]
+        },
+        {
+          "name": "Ghoti",
+          "files": [
+            "Survey_Goregaon_2/Ghoti.geojson"
+          ]
+        },
+        {
+          "name": "Ghumarra",
+          "files": [
+            "Survey_Goregaon_2/Ghumarra.geojson"
+          ]
+        },
+        {
+          "name": "Gidhadi",
+          "files": [
+            "Survey_Goregaon_2/Gidhadi.geojson"
+          ]
+        },
+        {
+          "name": "Girola",
+          "files": [
+            "Survey_Goregaon_2/Girola.geojson"
+          ]
+        },
+        {
+          "name": "Gondekhari",
+          "files": [
+            "Survey_Goregaon_2/Gondekhari.geojson"
+          ]
+        },
+        {
+          "name": "Goregaon",
+          "files": [
+            "Survey_Goregaon_2/Goregaon.geojson"
+          ]
+        },
+        {
+          "name": "Gowaritola",
+          "files": [
+            "Survey_Goregaon_2/Gowaritola.geojson"
+          ]
+        },
+        {
+          "name": "Halbitola (Tadha)",
+          "files": [
+            "Survey_Goregaon_2/Halbitola (Tadha).geojson"
+          ]
+        },
+        {
+          "name": "Hausitola",
+          "files": [
+            "Survey_Goregaon_2/Hausitola.geojson"
+          ]
+        },
+        {
+          "name": "Hirapur",
+          "files": [
+            "Survey_Goregaon_2/Hirapur.geojson"
+          ]
+        },
+        {
+          "name": "Hiratola",
+          "files": [
+            "Survey_Goregaon_2/Hiratola.geojson"
+          ]
+        },
+        {
+          "name": "Hirdamali",
+          "files": [
+            "Survey_Goregaon_2/Hirdamali.geojson"
+          ]
+        },
+        {
+          "name": "Isatola",
+          "files": [
+            "Survey_Goregaon_2/Isatola.geojson"
+          ]
+        },
+        {
+          "name": "Jambhulpani",
+          "files": [
+            "Survey_Goregaon_2/Jambhulpani.geojson"
+          ]
+        },
+        {
+          "name": "Kalimati",
+          "files": [
+            "Survey_Goregaon_2/Kalimati.geojson"
+          ]
+        },
+        {
+          "name": "Kalpathari",
+          "files": [
+            "Survey_Goregaon_2/Kalpathari.geojson"
+          ]
+        },
+        {
+          "name": "Kamargaon",
+          "files": [
+            "Survey_Goregaon_2/Kamargaon.geojson"
+          ]
+        },
+        {
+          "name": "Kanhartola",
+          "files": [
+            "Survey_Goregaon_2/Kanhartola.geojson"
+          ]
+        },
+        {
+          "name": "Kanhartola Chopa",
+          "files": [
+            "Survey_Goregaon_2/Kanhartola Chopa.geojson"
+          ]
+        },
+        {
+          "name": "Katangi",
+          "files": [
+            "Survey_Goregaon_2/Katangi.geojson"
+          ]
+        },
+        {
+          "name": "Kawaditola",
+          "files": [
+            "Survey_Goregaon_2/Kawaditola.geojson"
+          ]
+        },
+        {
+          "name": "Kawalewada",
+          "files": [
+            "Survey_Goregaon_2/Kawalewada.geojson"
+          ]
+        },
+        {
+          "name": "Khadipar",
+          "files": [
+            "Survey_Goregaon_2/Khadipar.geojson"
+          ]
+        },
+        {
+          "name": "Khadipartola",
+          "files": [
+            "Survey_Goregaon_2/Khadipartola.geojson"
+          ]
+        },
+        {
+          "name": "Khosetola",
+          "files": [
+            "Survey_Goregaon_2/Khosetola.geojson"
+          ]
+        },
+        {
+          "name": "Kurhadi",
+          "files": [
+            "Survey_Goregaon_2/Kurhadi.geojson"
+          ]
+        },
+        {
+          "name": "Lendezari",
+          "files": [
+            "Survey_Goregaon_2/Lendezari.geojson"
+          ]
+        },
+        {
+          "name": "Malpuri",
+          "files": [
+            "Survey_Goregaon_3/Malpuri.geojson"
+          ]
+        },
+        {
+          "name": "Meghatola",
+          "files": [
+            "Survey_Goregaon_3/Meghatola.geojson"
+          ]
+        },
+        {
+          "name": "Mhasgaon",
+          "files": [
+            "Survey_Goregaon_3/Mhasgaon.geojson"
+          ]
+        },
+        {
+          "name": "Mohadi",
+          "files": [
+            "Survey_Goregaon_3/Mohadi.geojson"
+          ]
+        },
+        {
+          "name": "Mohagaon",
+          "files": [
+            "Survey_Goregaon_3/Mohagaon.geojson"
+          ]
+        },
+        {
+          "name": "Mohagaon Bk",
+          "files": [
+            "Survey_Goregaon_3/Mohagaon Bk.geojson"
+          ]
+        },
+        {
+          "name": "Mundharitola",
+          "files": [
+            "Survey_Goregaon_3/Mundharitola.geojson"
+          ]
+        },
+        {
+          "name": "Mundipar",
+          "files": [
+            "Survey_Goregaon_3/Mundipar.geojson"
+          ]
+        },
+        {
+          "name": "Murdoli",
+          "files": [
+            "Survey_Goregaon_3/Murdoli.geojson"
+          ]
+        },
+        {
+          "name": "Nawargaon",
+          "files": [
+            "Survey_Goregaon_3/Nawargaon.geojson"
+          ]
+        },
+        {
+          "name": "Nimba",
+          "files": [
+            "Survey_Goregaon_3/Nimba.geojson"
+          ]
+        },
+        {
+          "name": "Nimba (Halbitola)",
+          "files": [
+            "Survey_Goregaon_3/Nimba (Halbitola).geojson"
+          ]
+        },
+        {
+          "name": "Nonitola",
+          "files": [
+            "Survey_Goregaon_3/Nonitola.geojson"
+          ]
+        },
+        {
+          "name": "Palewada",
+          "files": [
+            "Survey_Goregaon_3/Palewada.geojson"
+          ]
+        },
+        {
+          "name": "Palkheda",
+          "files": [
+            "Survey_Goregaon_3/Palkheda.geojson"
+          ]
+        },
+        {
+          "name": "Pangadi",
+          "files": [
+            "Survey_Goregaon_3/Pangadi.geojson"
+          ]
+        },
+        {
+          "name": "Pathantola",
+          "files": [
+            "Survey_Goregaon_3/Pathantola.geojson"
+          ]
+        },
+        {
+          "name": "Pathari",
+          "files": [
+            "Survey_Goregaon_3/Pathari.geojson"
+          ]
+        },
+        {
+          "name": "Pindakepar",
+          "files": [
+            "Survey_Goregaon_3/Pindakepar.geojson"
+          ]
+        },
+        {
+          "name": "Pipartola",
+          "files": [
+            "Survey_Goregaon_3/Pipartola.geojson"
+          ]
+        },
+        {
+          "name": "Purgaon",
+          "files": [
+            "Survey_Goregaon_3/Purgaon.geojson"
+          ]
+        },
+        {
+          "name": "Ramatola",
+          "files": [
+            "Survey_Goregaon_3/Ramatola.geojson"
+          ]
+        },
+        {
+          "name": "Rengepar",
+          "files": [
+            "Survey_Goregaon_3/Rengepar.geojson"
+          ]
+        },
+        {
+          "name": "Saitola",
+          "files": [
+            "Survey_Goregaon_3/Saitola.geojson"
+          ]
+        },
+        {
+          "name": "Salangtola",
+          "files": [
+            "Survey_Goregaon_3/Salangtola.geojson"
+          ]
+        },
+        {
+          "name": "Sarvatola",
+          "files": [
+            "Survey_Goregaon_3/Sarvatola.geojson"
+          ]
+        },
+        {
+          "name": "Satwa",
+          "files": [
+            "Survey_Goregaon_3/Satwa.geojson"
+          ]
+        },
+        {
+          "name": "Shaharwani",
+          "files": [
+            "Survey_Goregaon_3/Shaharwani.geojson"
+          ]
+        },
+        {
+          "name": "Silegaon",
+          "files": [
+            "Survey_Goregaon_3/Silegaon.geojson"
+          ]
+        },
+        {
+          "name": "Sonartola (N.V.)",
+          "files": [
+            "Survey_Goregaon_3/Sonartola (N.V.).geojson"
+          ]
+        },
+        {
+          "name": "Sondlagondi",
+          "files": [
+            "Survey_Goregaon_3/Sondlagondi.geojson"
+          ]
+        },
+        {
+          "name": "Sonegaon",
+          "files": [
+            "Survey_Goregaon_3/Sonegaon.geojson"
+          ]
+        },
+        {
+          "name": "Soni",
+          "files": [
+            "Survey_Goregaon_3/Soni.geojson"
+          ]
+        },
+        {
+          "name": "Sukhapur",
+          "files": [
+            "Survey_Goregaon_3/Sukhapur.geojson"
+          ]
+        },
+        {
+          "name": "Tedha",
+          "files": [
+            "Survey_Goregaon_3/Tedha.geojson"
+          ]
+        },
+        {
+          "name": "Telankhedi",
+          "files": [
+            "Survey_Goregaon_3/Telankhedi.geojson"
+          ]
+        },
+        {
+          "name": "Tilli",
+          "files": [
+            "Survey_Goregaon_3/Tilli.geojson"
+          ]
+        },
+        {
+          "name": "Timezari",
+          "files": [
+            "Survey_Goregaon_3/Timezari.geojson"
+          ]
+        },
+        {
+          "name": "Tumkheda Bk.",
+          "files": [
+            "Survey_Goregaon_3/Tumkheda Bk.geojson"
+          ]
+        },
+        {
+          "name": "Tumsar",
+          "files": [
+            "Survey_Goregaon_3/Tumsar.geojson"
+          ]
+        },
+        {
+          "name": "Zaliya",
+          "files": [
+            "Survey_Goregaon_3/Zaliya.geojson"
+          ]
+        },
+        {
+          "name": "Zanjiya",
+          "files": [
+            "Survey_Goregaon_3/Zanjiya.geojson"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sadak-Arjuni",
+      "villages": [
+        {
+          "name": "Baki",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Baki.geojson"
+          ]
+        },
+        {
+          "name": "Bamhani",
+          "files": []
+        },
+        {
+          "name": "Bauddha Nagar",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Bauddha Nagar.geojson"
+          ]
+        },
+        {
+          "name": "Bhadutola",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Bhadutola.geojson"
+          ]
+        },
+        {
+          "name": "Bhusaritola",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Bhusaritola.geojson"
+          ]
+        },
+        {
+          "name": "Birhi",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Birhi.geojson"
+          ]
+        },
+        {
+          "name": "Bolunda",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Bolunda.geojson"
+          ]
+        },
+        {
+          "name": "Bopabodi",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Bopabodi.geojson"
+          ]
+        },
+        {
+          "name": "Bothali",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Bothali.geojson"
+          ]
+        },
+        {
+          "name": "Chichtola",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Chichtola.geojson"
+          ]
+        },
+        {
+          "name": "Chikhali",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Chikhali.geojson"
+          ]
+        },
+        {
+          "name": "Chingi",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Chingi.geojson"
+          ]
+        },
+        {
+          "name": "Chirchadi",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Chirchadi.geojson"
+          ]
+        },
+        {
+          "name": "Dalli",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Dalli.geojson"
+          ]
+        },
+        {
+          "name": "Dawwa",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Dawwa.geojson"
+          ]
+        },
+        {
+          "name": "Dewapayli",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Dewapayli.geojson"
+          ]
+        },
+        {
+          "name": "Dhanori",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Dhanori.geojson"
+          ]
+        },
+        {
+          "name": "Dodke",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Dodke.geojson"
+          ]
+        },
+        {
+          "name": "Dongargaon",
+          "files": []
+        },
+        {
+          "name": "Duggipar",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Duggipar.geojson"
+          ]
+        },
+        {
+          "name": "Dunda",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Dunda.geojson"
+          ]
+        },
+        {
+          "name": "FOREST",
+          "files": [
+            "Survey_Sadak_Arjuni_1/FOREST.geojson"
+          ]
+        },
+        {
+          "name": "Futala",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Futala.geojson"
+          ]
+        },
+        {
+          "name": "Ghatbori K.",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Ghatbori K.geojson"
+          ]
+        },
+        {
+          "name": "Ghatbori Teli",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Ghatbori Teli.geojson"
+          ]
+        },
+        {
+          "name": "Ghategaon",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Ghategaon.geojson"
+          ]
+        },
+        {
+          "name": "Ghoti",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Ghoti.geojson"
+          ]
+        },
+        {
+          "name": "Girola",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Girola.geojson"
+          ]
+        },
+        {
+          "name": "Gongale",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Gongale.geojson"
+          ]
+        },
+        {
+          "name": "Gopaltoli",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Gopaltoli.geojson"
+          ]
+        },
+        {
+          "name": "Halbitola",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Halbitola.geojson"
+          ]
+        },
+        {
+          "name": "Heti Girola",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Heti Girola.geojson"
+          ]
+        },
+        {
+          "name": "Jambhali",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Jambhali.geojson"
+          ]
+        },
+        {
+          "name": "Kaneri Ram",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Kaneri Ram.geojson"
+          ]
+        },
+        {
+          "name": "Kanharpayli",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Kanharpayli.geojson"
+          ]
+        },
+        {
+          "name": "Katalwahi",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Katalwahi.geojson"
+          ]
+        },
+        {
+          "name": "Kawalewada",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Kawalewada.geojson"
+          ]
+        },
+        {
+          "name": "Kesalwada",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Kesalwada.geojson"
+          ]
+        },
+        {
+          "name": "Khadipar",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Khadipar.geojson"
+          ]
+        },
+        {
+          "name": "Khadki",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Khadki.geojson"
+          ]
+        },
+        {
+          "name": "Khairi",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Khairi.geojson"
+          ]
+        },
+        {
+          "name": "Khajari",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Khajari.geojson"
+          ]
+        },
+        {
+          "name": "Khari Hamesh Rithi",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Khari Hamesh Rithi.geojson"
+          ]
+        },
+        {
+          "name": "Khoba",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Khoba.geojson"
+          ]
+        },
+        {
+          "name": "Khodshivani",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Khodshivani.geojson"
+          ]
+        },
+        {
+          "name": "Khurshipar",
+          "files": [
+            "Survey_Sadak_Arjuni_1/Khurshipar.geojson"
+          ]
+        },
+        {
+          "name": "Kodameli",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Kodameli.geojson"
+          ]
+        },
+        {
+          "name": "Kohalipar",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Kohalipar.geojson"
+          ]
+        },
+        {
+          "name": "Kohalitola",
+          "files": []
+        },
+        {
+          "name": "Kohmara",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Kohmara.geojson"
+          ]
+        },
+        {
+          "name": "Kokana Gosai",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Kokana Gosai.geojson"
+          ]
+        },
+        {
+          "name": "Kokana J.",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Kokana J.geojson"
+          ]
+        },
+        {
+          "name": "Kolargaon",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Kolargaon.geojson"
+          ]
+        },
+        {
+          "name": "Kosabi",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Kosabi.geojson"
+          ]
+        },
+        {
+          "name": "Kosamghat",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Kosamghat.geojson"
+          ]
+        },
+        {
+          "name": "Kosamtondi",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Kosamtondi.geojson"
+          ]
+        },
+        {
+          "name": "Koylari",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Koylari.geojson"
+          ]
+        },
+        {
+          "name": "Lendezari",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Lendezari.geojson"
+          ]
+        },
+        {
+          "name": "Mahuli",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Mahuli.geojson"
+          ]
+        },
+        {
+          "name": "Malijunga",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Malijunga.geojson"
+          ]
+        },
+        {
+          "name": "Manditola",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Manditola.geojson"
+          ]
+        },
+        {
+          "name": "Maneri",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Maneri.geojson"
+          ]
+        },
+        {
+          "name": "Mangezari",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Mangezari.geojson"
+          ]
+        },
+        {
+          "name": "Maramjob",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Maramjob.geojson"
+          ]
+        },
+        {
+          "name": "Mendki",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Mendki.geojson"
+          ]
+        },
+        {
+          "name": "Mhaswani",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Mhaswani.geojson"
+          ]
+        },
+        {
+          "name": "Mogarra",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Mogarra.geojson"
+          ]
+        },
+        {
+          "name": "Mohgata",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Mohgata.geojson"
+          ]
+        },
+        {
+          "name": "Mundipar",
+          "files": []
+        },
+        {
+          "name": "Murpar",
+          "files": []
+        },
+        {
+          "name": "Nainpur",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Nainpur.geojson"
+          ]
+        },
+        {
+          "name": "Nishani (Rithi)",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Nishani (Rithi).geojson"
+          ]
+        },
+        {
+          "name": "Palasgaon",
+          "files": []
+        },
+        {
+          "name": "Pandhari",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Pandhari.geojson"
+          ]
+        },
+        {
+          "name": "Pandharwani",
+          "files": []
+        },
+        {
+          "name": "Parsodi",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Parsodi.geojson"
+          ]
+        },
+        {
+          "name": "Patekurra",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Patekurra.geojson"
+          ]
+        },
+        {
+          "name": "Pindakepar Rithi",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Pindakepar Rithi.geojson"
+          ]
+        },
+        {
+          "name": "Pipri",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Pipri.geojson"
+          ]
+        },
+        {
+          "name": "Pradhantola",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Pradhantola.geojson"
+          ]
+        },
+        {
+          "name": "Purkabadi",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Purkabadi.geojson"
+          ]
+        },
+        {
+          "name": "Putli",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Putli.geojson"
+          ]
+        },
+        {
+          "name": "Rajguda",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Rajguda.geojson"
+          ]
+        },
+        {
+          "name": "Raka",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Raka.geojson"
+          ]
+        },
+        {
+          "name": "Rengepar",
+          "files": []
+        },
+        {
+          "name": "Sadakarjuni",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Sadakarjuni.geojson"
+          ]
+        },
+        {
+          "name": "Sahakepar",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Sahakepar.geojson"
+          ]
+        },
+        {
+          "name": "Saledharani",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Saledharani.geojson"
+          ]
+        },
+        {
+          "name": "Saundal",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Saundal.geojson"
+          ]
+        },
+        {
+          "name": "Sawangi",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Sawangi.geojson"
+          ]
+        },
+        {
+          "name": "Shenda",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Shenda.geojson"
+          ]
+        },
+        {
+          "name": "Shivantola",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Shivantola.geojson"
+          ]
+        },
+        {
+          "name": "Sindipar",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Sindipar.geojson"
+          ]
+        },
+        {
+          "name": "Sitepar",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Sitepar.geojson"
+          ]
+        },
+        {
+          "name": "Temani",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Temani.geojson"
+          ]
+        },
+        {
+          "name": "Thadezari",
+          "files": []
+        },
+        {
+          "name": "Tidka",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Tidka.geojson"
+          ]
+        },
+        {
+          "name": "Usikheda",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Usikheda.geojson"
+          ]
+        },
+        {
+          "name": "Wadegaon",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Wadegaon.geojson"
+          ]
+        },
+        {
+          "name": "Zankar Gondi",
+          "files": [
+            "Survey_Sadak_Arjuni_2/Zankar Gondi.geojson"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Salekasa",
+      "villages": [
+        {
+          "name": "Amgaon kh. (CT)",
+          "files": [
+            "Survey_Salekasa_1/Amgaon kh. (CT).geojson"
+          ]
+        },
+        {
+          "name": "Asaitola",
+          "files": [
+            "Survey_Salekasa_1/Asaitola.geojson"
+          ]
+        },
+        {
+          "name": "Bakal Sarra",
+          "files": [
+            "Survey_Salekasa_1/Bakal Sarra.geojson"
+          ]
+        },
+        {
+          "name": "Bamhani",
+          "files": [
+            "Survey_Salekasa_1/Bamhani.geojson"
+          ]
+        },
+        {
+          "name": "Banjari",
+          "files": [
+            "Survey_Salekasa_1/Banjari.geojson"
+          ]
+        },
+        {
+          "name": "Bhadipar",
+          "files": [
+            "Survey_Salekasa_1/Bhadipar.geojson"
+          ]
+        },
+        {
+          "name": "Bhajepar",
+          "files": [
+            "Survey_Salekasa_1/Bhajepar.geojson"
+          ]
+        },
+        {
+          "name": "Bhajiyadand",
+          "files": [
+            "Survey_Salekasa_1/Bhajiyadand.geojson"
+          ]
+        },
+        {
+          "name": "Bhonsula",
+          "files": [
+            "Survey_Salekasa_1/Bhonsula.geojson"
+          ]
+        },
+        {
+          "name": "Bijepar",
+          "files": [
+            "Survey_Salekasa_1/Bijepar.geojson"
+          ]
+        },
+        {
+          "name": "Binzali",
+          "files": [
+            "Survey_Salekasa_1/Binzali.geojson"
+          ]
+        },
+        {
+          "name": "Bodal bodi",
+          "files": [
+            "Survey_Salekasa_1/Bodal bodi.geojson"
+          ]
+        },
+        {
+          "name": "Bramhantola",
+          "files": [
+            "Survey_Salekasa_1/Bramhantola.geojson"
+          ]
+        },
+        {
+          "name": "Chandsuraj",
+          "files": [
+            "Survey_Salekasa_1/Chandsuraj.geojson"
+          ]
+        },
+        {
+          "name": "Daldalkuhi",
+          "files": [
+            "Survey_Salekasa_1/Daldalkuhi.geojson"
+          ]
+        },
+        {
+          "name": "Dandhari",
+          "files": [
+            "Survey_Salekasa_1/Dandhari.geojson"
+          ]
+        },
+        {
+          "name": "Darbada",
+          "files": [
+            "Survey_Salekasa_1/Darbada.geojson"
+          ]
+        },
+        {
+          "name": "Darrekasa",
+          "files": [
+            "Survey_Salekasa_1/Darrekasa.geojson"
+          ]
+        },
+        {
+          "name": "Dhanegaon",
+          "files": [
+            "Survey_Salekasa_1/Dhanegaon.geojson"
+          ]
+        },
+        {
+          "name": "Dhanoli",
+          "files": [
+            "Survey_Salekasa_1/Dhanoli.geojson"
+          ]
+        },
+        {
+          "name": "Dhansuwa",
+          "files": [
+            "Survey_Salekasa_1/Dhansuwa.geojson"
+          ]
+        },
+        {
+          "name": "Diwatesur",
+          "files": [
+            "Survey_Salekasa_1/Diwatesur.geojson"
+          ]
+        },
+        {
+          "name": "Domatola",
+          "files": [
+            "Survey_Salekasa_1/Domatola.geojson"
+          ]
+        },
+        {
+          "name": "Durgutola",
+          "files": [
+            "Survey_Salekasa_1/Durgutola.geojson"
+          ]
+        },
+        {
+          "name": "Gallatola",
+          "files": [
+            "Survey_Salekasa_1/Gallatola.geojson"
+          ]
+        },
+        {
+          "name": "Gandhitola",
+          "files": [
+            "Survey_Salekasa_1/Gandhitola.geojson"
+          ]
+        },
+        {
+          "name": "Gendurzariya",
+          "files": [
+            "Survey_Salekasa_1/Gendurzariya.geojson"
+          ]
+        },
+        {
+          "name": "Ghonsi",
+          "files": [
+            "Survey_Salekasa_1/Ghonsi.geojson"
+          ]
+        },
+        {
+          "name": "Girola",
+          "files": [
+            "Survey_Salekasa_1/Girola.geojson"
+          ]
+        },
+        {
+          "name": "Gonditola",
+          "files": [
+            "Survey_Salekasa_1/Gonditola.geojson"
+          ]
+        },
+        {
+          "name": "Gorre",
+          "files": [
+            "Survey_Salekasa_1/Gorre.geojson"
+          ]
+        },
+        {
+          "name": "Halbitola",
+          "files": []
+        },
+        {
+          "name": "Hititola",
+          "files": [
+            "Survey_Salekasa_1/Hititola.geojson"
+          ]
+        },
+        {
+          "name": "Isanatola",
+          "files": [
+            "Survey_Salekasa_1/Isanatola.geojson"
+          ]
+        },
+        {
+          "name": "Jamakudo",
+          "files": [
+            "Survey_Salekasa_1/Jamakudo.geojson"
+          ]
+        },
+        {
+          "name": "Jambhadi",
+          "files": [
+            "Survey_Salekasa_1/Jambhadi.geojson"
+          ]
+        },
+        {
+          "name": "Kachargad",
+          "files": [
+            "Survey_Salekasa_1/Kachargad.geojson"
+          ]
+        },
+        {
+          "name": "Kadhotitola",
+          "files": [
+            "Survey_Salekasa_1/Kadhotitola.geojson"
+          ]
+        },
+        {
+          "name": "Kahali",
+          "files": [
+            "Survey_Salekasa_1/Kahali.geojson"
+          ]
+        },
+        {
+          "name": "Kamakazari",
+          "files": [
+            "Survey_Salekasa_1/Kamakazari.geojson"
+          ]
+        },
+        {
+          "name": "Karutola",
+          "files": [
+            "Survey_Salekasa_1/Karutola.geojson"
+          ]
+        },
+        {
+          "name": "Kawarabandh",
+          "files": [
+            "Survey_Salekasa_1/Kawarabandh.geojson"
+          ]
+        },
+        {
+          "name": "Khedepar",
+          "files": [
+            "Survey_Salekasa_1/Khedepar.geojson"
+          ]
+        },
+        {
+          "name": "Kholgad",
+          "files": [
+            "Survey_Salekasa_1/Kholgad.geojson"
+          ]
+        },
+        {
+          "name": "Kopalgad",
+          "files": [
+            "Survey_Salekasa_1/Kopalgad.geojson"
+          ]
+        },
+        {
+          "name": "Kosamtarra",
+          "files": [
+            "Survey_Salekasa_1/Kosamtarra.geojson"
+          ]
+        },
+        {
+          "name": "Kotara",
+          "files": [
+            "Survey_Salekasa_1/Kotara.geojson"
+          ]
+        },
+        {
+          "name": "Kotjambhora",
+          "files": [
+            "Survey_Salekasa_1/Kotjambhora.geojson"
+          ]
+        },
+        {
+          "name": "Kular Bhatti",
+          "files": [
+            "Survey_Salekasa_1/Kular Bhatti.geojson"
+          ]
+        },
+        {
+          "name": "Kumbhartola",
+          "files": [
+            "Survey_Salekasa_1/Kumbhartola.geojson"
+          ]
+        },
+        {
+          "name": "Kunbitola",
+          "files": [
+            "Survey_Salekasa_1/Kunbitola.geojson"
+          ]
+        },
+        {
+          "name": "Labhan Dharni",
+          "files": [
+            "Survey_Salekasa_2/Labhan Dharni.geojson"
+          ]
+        },
+        {
+          "name": "Latori",
+          "files": [
+            "Survey_Salekasa_2/Latori.geojson"
+          ]
+        },
+        {
+          "name": "Lohara",
+          "files": [
+            "Survey_Salekasa_2/Lohara.geojson"
+          ]
+        },
+        {
+          "name": "Makkatola",
+          "files": [
+            "Survey_Salekasa_2/Makkatola.geojson"
+          ]
+        },
+        {
+          "name": "Managad",
+          "files": [
+            "Survey_Salekasa_2/Managad.geojson"
+          ]
+        },
+        {
+          "name": "Maramjob",
+          "files": [
+            "Survey_Salekasa_2/Maramjob.geojson"
+          ]
+        },
+        {
+          "name": "Marka Khanda",
+          "files": [
+            "Survey_Salekasa_2/Marka Khanda.geojson"
+          ]
+        },
+        {
+          "name": "Mohatola",
+          "files": [
+            "Survey_Salekasa_2/Mohatola.geojson"
+          ]
+        },
+        {
+          "name": "Mokasitola",
+          "files": [
+            "Survey_Salekasa_2/Mokasitola.geojson"
+          ]
+        },
+        {
+          "name": "Mundipar",
+          "files": [
+            "Survey_Salekasa_2/Mundipar.geojson"
+          ]
+        },
+        {
+          "name": "Murkudoh",
+          "files": [
+            "Survey_Salekasa_2/Murkudoh.geojson"
+          ]
+        },
+        {
+          "name": "Nanwha",
+          "files": [
+            "Survey_Salekasa_2/Nanwha.geojson"
+          ]
+        },
+        {
+          "name": "Navegaon",
+          "files": [
+            "Survey_Salekasa_2/Navegaon.geojson"
+          ]
+        },
+        {
+          "name": "Nawatola",
+          "files": [
+            "Survey_Salekasa_2/Nawatola.geojson"
+          ]
+        },
+        {
+          "name": "Nimba",
+          "files": [
+            "Survey_Salekasa_2/Nimba.geojson"
+          ]
+        },
+        {
+          "name": "Pandhari",
+          "files": [
+            "Survey_Salekasa_2/Pandhari.geojson"
+          ]
+        },
+        {
+          "name": "Pandharwani",
+          "files": [
+            "Survey_Salekasa_2/Pandharwani.geojson"
+          ]
+        },
+        {
+          "name": "Pangaon",
+          "files": [
+            "Survey_Salekasa_2/Pangaon.geojson"
+          ]
+        },
+        {
+          "name": "Paol Dawana",
+          "files": [
+            "Survey_Salekasa_2/Paol Dawana.geojson"
+          ]
+        },
+        {
+          "name": "Pathantola",
+          "files": [
+            "Survey_Salekasa_2/Pathantola.geojson"
+          ]
+        },
+        {
+          "name": "Pathari",
+          "files": [
+            "Survey_Salekasa_2/Pathari.geojson"
+          ]
+        },
+        {
+          "name": "Pipariya",
+          "files": [
+            "Survey_Salekasa_2/Pipariya.geojson"
+          ]
+        },
+        {
+          "name": "Powaritola",
+          "files": [
+            "Survey_Salekasa_2/Powaritola.geojson"
+          ]
+        },
+        {
+          "name": "Ramatola",
+          "files": [
+            "Survey_Salekasa_2/Ramatola.geojson"
+          ]
+        },
+        {
+          "name": "Rondha",
+          "files": [
+            "Survey_Salekasa_2/Rondha.geojson"
+          ]
+        },
+        {
+          "name": "Sakaritola",
+          "files": [
+            "Survey_Salekasa_2/Sakaritola.geojson"
+          ]
+        },
+        {
+          "name": "Sakharitola",
+          "files": [
+            "Survey_Salekasa_2/Sakharitola.geojson"
+          ]
+        },
+        {
+          "name": "Salaitola",
+          "files": [
+            "Survey_Salekasa_2/Salaitola.geojson"
+          ]
+        },
+        {
+          "name": "Salangtola",
+          "files": [
+            "Survey_Salekasa_2/Salangtola.geojson"
+          ]
+        },
+        {
+          "name": "Salekasa",
+          "files": [
+            "Survey_Salekasa_2/Salekasa.geojson"
+          ]
+        },
+        {
+          "name": "Satgaon",
+          "files": [
+            "Survey_Salekasa_2/Satgaon.geojson"
+          ]
+        },
+        {
+          "name": "Serpar",
+          "files": [
+            "Survey_Salekasa_2/Serpar.geojson"
+          ]
+        },
+        {
+          "name": "Sirmalkasa",
+          "files": [
+            "Survey_Salekasa_2/Sirmalkasa.geojson"
+          ]
+        },
+        {
+          "name": "Sonartola",
+          "files": [
+            "Survey_Salekasa_2/Sonartola.geojson"
+          ]
+        },
+        {
+          "name": "Sonpuri",
+          "files": [
+            "Survey_Salekasa_2/Sonpuri.geojson"
+          ]
+        },
+        {
+          "name": "Tahkazari",
+          "files": [
+            "Survey_Salekasa_2/Tahkazari.geojson"
+          ]
+        },
+        {
+          "name": "Tirkhedi",
+          "files": [
+            "Survey_Salekasa_2/Tirkhedi.geojson"
+          ]
+        },
+        {
+          "name": "Toyagondi",
+          "files": [
+            "Survey_Salekasa_2/Toyagondi.geojson"
+          ]
+        },
+        {
+          "name": "Vicharpur",
+          "files": [
+            "Survey_Salekasa_2/Vicharpur.geojson"
+          ]
+        },
+        {
+          "name": "Zaliya",
+          "files": [
+            "Survey_Salekasa_2/Zaliya.geojson"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tirora",
+      "villages": [
+        {
+          "name": "Alezari",
+          "files": [
+            "Survey_Tirora_1/Alezari.geojson"
+          ]
+        },
+        {
+          "name": "Arabkasa",
+          "files": [
+            "Survey_Tirora_1/Arabkasa.geojson"
+          ]
+        },
+        {
+          "name": "Arjuni",
+          "files": [
+            "Survey_Tirora_1/Arjuni.geojson"
+          ]
+        },
+        {
+          "name": "Atari",
+          "files": [
+            "Survey_Tirora_1/Atari.geojson"
+          ]
+        },
+        {
+          "name": "Bagholi",
+          "files": [
+            "Survey_Tirora_1/Bagholi.geojson"
+          ]
+        },
+        {
+          "name": "Baiwada",
+          "files": [
+            "Survey_Tirora_1/Baiwada.geojson"
+          ]
+        },
+        {
+          "name": "Balapur",
+          "files": [
+            "Survey_Tirora_1/Balapur.geojson"
+          ]
+        },
+        {
+          "name": "Barbaspura",
+          "files": [
+            "Survey_Tirora_1/Barbaspura.geojson"
+          ]
+        },
+        {
+          "name": "Belati bk",
+          "files": [
+            "Survey_Tirora_1/Belati bk.geojson"
+          ]
+        },
+        {
+          "name": "Berdipar",
+          "files": []
+        },
+        {
+          "name": "Bhajepar",
+          "files": [
+            "Survey_Tirora_1/Bhajepar.geojson"
+          ]
+        },
+        {
+          "name": "Bhambodi",
+          "files": [
+            "Survey_Tirora_1/Bhambodi.geojson"
+          ]
+        },
+        {
+          "name": "Bhiwapur",
+          "files": [
+            "Survey_Tirora_1/Bhiwapur.geojson"
+          ]
+        },
+        {
+          "name": "Bhuratola",
+          "files": [
+            "Survey_Tirora_1/Bhuratola.geojson"
+          ]
+        },
+        {
+          "name": "Bihiriya",
+          "files": [
+            "Survey_Tirora_1/Bihiriya.geojson"
+          ]
+        },
+        {
+          "name": "Biroli",
+          "files": [
+            "Survey_Tirora_1/Biroli.geojson"
+          ]
+        },
+        {
+          "name": "Birsi",
+          "files": [
+            "Survey_Tirora_1/Birsi.geojson"
+          ]
+        },
+        {
+          "name": "Boda",
+          "files": [
+            "Survey_Tirora_1/Boda.geojson"
+          ]
+        },
+        {
+          "name": "Bodalkasa",
+          "files": [
+            "Survey_Tirora_1/Bodalkasa.geojson"
+          ]
+        },
+        {
+          "name": "Bondarani",
+          "files": [
+            "Survey_Tirora_1/Bondarani.geojson"
+          ]
+        },
+        {
+          "name": "Bopesar",
+          "files": [
+            "Survey_Tirora_1/Bopesar.geojson"
+          ]
+        },
+        {
+          "name": "Bora",
+          "files": [
+            "Survey_Tirora_1/Bora.geojson"
+          ]
+        },
+        {
+          "name": "Borgaon",
+          "files": [
+            "Survey_Tirora_1/Borgaon.geojson"
+          ]
+        },
+        {
+          "name": "Budhewada",
+          "files": [
+            "Survey_Tirora_1/Budhewada.geojson"
+          ]
+        },
+        {
+          "name": "Chandori bk",
+          "files": [
+            "Survey_Tirora_1/Chandori bk.geojson"
+          ]
+        },
+        {
+          "name": "Chandori kh.",
+          "files": [
+            "Survey_Tirora_1/Chandori kh.geojson"
+          ]
+        },
+        {
+          "name": "Chikhali",
+          "files": [
+            "Survey_Tirora_1/Chikhali.geojson"
+          ]
+        },
+        {
+          "name": "Chirekhani",
+          "files": [
+            "Survey_Tirora_1/Chirekhani.geojson"
+          ]
+        },
+        {
+          "name": "Chorkhamara",
+          "files": [
+            "Survey_Tirora_1/Chorkhamara.geojson"
+          ]
+        },
+        {
+          "name": "Churadi",
+          "files": [
+            "Survey_Tirora_1/Churadi.geojson"
+          ]
+        },
+        {
+          "name": "Dabbetola",
+          "files": [
+            "Survey_Tirora_1/Dabbetola.geojson"
+          ]
+        },
+        {
+          "name": "Dhadari",
+          "files": [
+            "Survey_Tirora_1/Dhadari.geojson"
+          ]
+        },
+        {
+          "name": "Dhadhari",
+          "files": [
+            "Survey_Tirora_1/Dhadhari.geojson"
+          ]
+        },
+        {
+          "name": "Dongargaon",
+          "files": [
+            "Survey_Tirora_1/Dongargaon.geojson"
+          ]
+        },
+        {
+          "name": "FOREST",
+          "files": [
+            "Survey_Tirora_1/FOREST.geojson"
+          ]
+        },
+        {
+          "name": "Gangla",
+          "files": [
+            "Survey_Tirora_1/Gangla.geojson"
+          ]
+        },
+        {
+          "name": "Garada",
+          "files": [
+            "Survey_Tirora_1/Garada.geojson"
+          ]
+        },
+        {
+          "name": "Ghatkuroda",
+          "files": [
+            "Survey_Tirora_1/Ghatkuroda.geojson"
+          ]
+        },
+        {
+          "name": "Ghogara",
+          "files": [
+            "Survey_Tirora_1/Ghogara.geojson"
+          ]
+        },
+        {
+          "name": "Ghoti",
+          "files": [
+            "Survey_Tirora_1/Ghoti.geojson"
+          ]
+        },
+        {
+          "name": "Gond mohadi",
+          "files": [
+            "Survey_Tirora_1/Gond mohadi.geojson"
+          ]
+        },
+        {
+          "name": "Govindtola",
+          "files": [
+            "Survey_Tirora_1/Govindtola.geojson"
+          ]
+        },
+        {
+          "name": "Gumadhawada",
+          "files": [
+            "Survey_Tirora_1/Gumadhawada.geojson"
+          ]
+        },
+        {
+          "name": "Indora br.",
+          "files": [
+            "Survey_Tirora_2/Indora br.geojson"
+          ]
+        },
+        {
+          "name": "Indora kh",
+          "files": [
+            "Survey_Tirora_2/Indora kh.geojson"
+          ]
+        },
+        {
+          "name": "Isapur",
+          "files": [
+            "Survey_Tirora_2/Isapur.geojson"
+          ]
+        },
+        {
+          "name": "Jamuniya",
+          "files": [
+            "Survey_Tirora_2/Jamuniya.geojson"
+          ]
+        },
+        {
+          "name": "Kachekhani",
+          "files": [
+            "Survey_Tirora_2/Kachekhani.geojson"
+          ]
+        },
+        {
+          "name": "Kachewani",
+          "files": [
+            "Survey_Tirora_2/Kachewani.geojson"
+          ]
+        },
+        {
+          "name": "Kamakazari",
+          "files": [
+            "Survey_Tirora_2/Kamakazari.geojson"
+          ]
+        },
+        {
+          "name": "Karti bk.",
+          "files": [
+            "Survey_Tirora_2/Karti bk.geojson"
+          ]
+        },
+        {
+          "name": "Karti kh.",
+          "files": [
+            "Survey_Tirora_2/Karti kh.geojson"
+          ]
+        },
+        {
+          "name": "Kawalewada",
+          "files": [
+            "Survey_Tirora_2/Kawalewada.geojson"
+          ]
+        },
+        {
+          "name": "Kesalwada",
+          "files": [
+            "Survey_Tirora_2/Kesalwada.geojson"
+          ]
+        },
+        {
+          "name": "Khadaki",
+          "files": [
+            "Survey_Tirora_2/Khadaki.geojson"
+          ]
+        },
+        {
+          "name": "Khairbodi",
+          "files": [
+            "Survey_Tirora_2/Khairbodi.geojson"
+          ]
+        },
+        {
+          "name": "Khairi",
+          "files": [
+            "Survey_Tirora_2/Khairi.geojson"
+          ]
+        },
+        {
+          "name": "Khairlanji",
+          "files": [
+            "Survey_Tirora_2/Khairlanji.geojson"
+          ]
+        },
+        {
+          "name": "Khamari",
+          "files": [
+            "Survey_Tirora_2/Khamari.geojson"
+          ]
+        },
+        {
+          "name": "Khedepar",
+          "files": [
+            "Survey_Tirora_2/Khedepar.geojson"
+          ]
+        },
+        {
+          "name": "Khodgaon",
+          "files": [
+            "Survey_Tirora_2/Khodgaon.geojson"
+          ]
+        },
+        {
+          "name": "Khopada",
+          "files": [
+            "Survey_Tirora_2/Khopada.geojson"
+          ]
+        },
+        {
+          "name": "Khurkhuli",
+          "files": [
+            "Survey_Tirora_2/Khurkhuli.geojson"
+          ]
+        },
+        {
+          "name": "Khursipar",
+          "files": [
+            "Survey_Tirora_2/Khursipar.geojson"
+          ]
+        },
+        {
+          "name": "Kindgipar",
+          "files": [
+            "Survey_Tirora_2/Kindgipar.geojson"
+          ]
+        },
+        {
+          "name": "Kodelohara",
+          "files": [
+            "Survey_Tirora_2/Kodelohara.geojson"
+          ]
+        },
+        {
+          "name": "Kodobarra",
+          "files": [
+            "Survey_Tirora_2/Kodobarra.geojson"
+          ]
+        },
+        {
+          "name": "Koweshwar",
+          "files": [
+            "Survey_Tirora_2/Koweshwar.geojson"
+          ]
+        },
+        {
+          "name": "Koylari",
+          "files": [
+            "Survey_Tirora_2/Koylari.geojson"
+          ]
+        },
+        {
+          "name": "Kulpa",
+          "files": [
+            "Survey_Tirora_2/Kulpa.geojson"
+          ]
+        },
+        {
+          "name": "Lakhegaon",
+          "files": [
+            "Survey_Tirora_2/Lakhegaon.geojson"
+          ]
+        },
+        {
+          "name": "Ledada",
+          "files": [
+            "Survey_Tirora_2/Ledada.geojson"
+          ]
+        },
+        {
+          "name": "Lonara",
+          "files": [
+            "Survey_Tirora_2/Lonara.geojson"
+          ]
+        },
+        {
+          "name": "Malakazari",
+          "files": [
+            "Survey_Tirora_2/Malakazari.geojson"
+          ]
+        },
+        {
+          "name": "Malhi",
+          "files": [
+            "Survey_Tirora_2/Malhi.geojson"
+          ]
+        },
+        {
+          "name": "Malpuri",
+          "files": [
+            "Survey_Tirora_2/Malpuri.geojson"
+          ]
+        },
+        {
+          "name": "Mandawi",
+          "files": [
+            "Survey_Tirora_2/Mandawi.geojson"
+          ]
+        },
+        {
+          "name": "Mangezari",
+          "files": [
+            "Survey_Tirora_2/Mangezari.geojson"
+          ]
+        },
+        {
+          "name": "Manora",
+          "files": [
+            "Survey_Tirora_2/Manora.geojson"
+          ]
+        },
+        {
+          "name": "Marartola",
+          "files": [
+            "Survey_Tirora_2/Marartola.geojson"
+          ]
+        },
+        {
+          "name": "Mardagondi",
+          "files": [
+            "Survey_Tirora_2/Mardagondi.geojson"
+          ]
+        },
+        {
+          "name": "Maregaon",
+          "files": [
+            "Survey_Tirora_2/Maregaon.geojson"
+          ]
+        },
+        {
+          "name": "Mendha",
+          "files": [
+            "Survey_Tirora_2/Mendha.geojson"
+          ]
+        },
+        {
+          "name": "Mendipur",
+          "files": [
+            "Survey_Tirora_2/Mendipur.geojson"
+          ]
+        },
+        {
+          "name": "Mundikota",
+          "files": [
+            "Survey_Tirora_2/Mundikota.geojson"
+          ]
+        },
+        {
+          "name": "Mundipar",
+          "files": [
+            "Survey_Tirora_2/Mundipar.geojson"
+          ]
+        },
+        {
+          "name": "Murmadi",
+          "files": [
+            "Survey_Tirora_2/Murmadi.geojson"
+          ]
+        },
+        {
+          "name": "Murpar",
+          "files": [
+            "Survey_Tirora_2/Murpar.geojson"
+          ]
+        },
+        {
+          "name": "Nahartola",
+          "files": [
+            "Survey_Tirora_3/Nahartola.geojson"
+          ]
+        },
+        {
+          "name": "Nandalpar",
+          "files": [
+            "Survey_Tirora_3/Nandalpar.geojson"
+          ]
+        },
+        {
+          "name": "Nandnagar",
+          "files": [
+            "Survey_Tirora_3/Nandnagar.geojson"
+          ]
+        },
+        {
+          "name": "Nawargaon",
+          "files": [
+            "Survey_Tirora_3/Nawargaon.geojson"
+          ]
+        },
+        {
+          "name": "Nawegaon kh",
+          "files": [
+            "Survey_Tirora_3/Nawegaon kh.geojson"
+          ]
+        },
+        {
+          "name": "Nawezari",
+          "files": [
+            "Survey_Tirora_3/Nawezari.geojson"
+          ]
+        },
+        {
+          "name": "Nilagondi",
+          "files": [
+            "Survey_Tirora_3/Nilagondi.geojson"
+          ]
+        },
+        {
+          "name": "Nimgaon",
+          "files": [
+            "Survey_Tirora_3/Nimgaon.geojson"
+          ]
+        },
+        {
+          "name": "Paldongari",
+          "files": [
+            "Survey_Tirora_3/Paldongari.geojson"
+          ]
+        },
+        {
+          "name": "Panjara",
+          "files": [
+            "Survey_Tirora_3/Panjara.geojson"
+          ]
+        },
+        {
+          "name": "Paraswada",
+          "files": [
+            "Survey_Tirora_3/Paraswada.geojson"
+          ]
+        },
+        {
+          "name": "Patiltola",
+          "files": [
+            "Survey_Tirora_3/Patiltola.geojson"
+          ]
+        },
+        {
+          "name": "Pindkepar",
+          "files": [
+            "Survey_Tirora_3/Pindkepar.geojson"
+          ]
+        },
+        {
+          "name": "Pipariya",
+          "files": [
+            "Survey_Tirora_3/Pipariya.geojson"
+          ]
+        },
+        {
+          "name": "Pujaritola",
+          "files": [
+            "Survey_Tirora_3/Pujaritola.geojson"
+          ]
+        },
+        {
+          "name": "Rustampur",
+          "files": [
+            "Survey_Tirora_3/Rustampur.geojson"
+          ]
+        },
+        {
+          "name": "Salebardi",
+          "files": [
+            "Survey_Tirora_3/Salebardi.geojson"
+          ]
+        },
+        {
+          "name": "Sarandi",
+          "files": [
+            "Survey_Tirora_3/Sarandi.geojson"
+          ]
+        },
+        {
+          "name": "Sarra",
+          "files": [
+            "Survey_Tirora_3/Sarra.geojson"
+          ]
+        },
+        {
+          "name": "Satona",
+          "files": [
+            "Survey_Tirora_3/Satona.geojson"
+          ]
+        },
+        {
+          "name": "Sawara",
+          "files": [
+            "Survey_Tirora_3/Sawara.geojson"
+          ]
+        },
+        {
+          "name": "Sejagaon",
+          "files": [
+            "Survey_Tirora_3/Sejagaon.geojson"
+          ]
+        },
+        {
+          "name": "Selotpar",
+          "files": [
+            "Survey_Tirora_3/Selotpar.geojson"
+          ]
+        },
+        {
+          "name": "Silli",
+          "files": [
+            "Survey_Tirora_3/Silli.geojson"
+          ]
+        },
+        {
+          "name": "Sitepar",
+          "files": [
+            "Survey_Tirora_3/Sitepar.geojson"
+          ]
+        },
+        {
+          "name": "Sonegaon",
+          "files": [
+            "Survey_Tirora_3/Sonegaon.geojson"
+          ]
+        },
+        {
+          "name": "Sonekhari",
+          "files": [
+            "Survey_Tirora_3/Sonekhari.geojson"
+          ]
+        },
+        {
+          "name": "Sonoli",
+          "files": [
+            "Survey_Tirora_3/Sonoli.geojson"
+          ]
+        },
+        {
+          "name": "Sukadi",
+          "files": [
+            "Survey_Tirora_3/Sukadi.geojson"
+          ]
+        },
+        {
+          "name": "Thanegaon",
+          "files": [
+            "Survey_Tirora_3/Thanegaon.geojson"
+          ]
+        },
+        {
+          "name": "Tirora (M Cl)",
+          "files": [
+            "Survey_Tirora_3/Tirora (M Cl).geojson"
+          ]
+        },
+        {
+          "name": "Umari",
+          "files": [
+            "Survey_Tirora_3/Umari.geojson"
+          ]
+        },
+        {
+          "name": "Vihirgaon",
+          "files": [
+            "Survey_Tirora_3/Vihirgaon.geojson"
+          ]
+        },
+        {
+          "name": "Wadegaon",
+          "files": [
+            "Survey_Tirora_3/Wadegaon.geojson"
+          ]
+        },
+        {
+          "name": "Wadhona",
+          "files": [
+            "Survey_Tirora_3/Wadhona.geojson"
+          ]
+        },
+        {
+          "name": "Yedamakot",
+          "files": [
+            "Survey_Tirora_3/Yedamakot.geojson"
+          ]
+        }
+      ]
+    }
+  ]
+}
