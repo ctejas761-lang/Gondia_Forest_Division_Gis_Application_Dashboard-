@@ -1,0 +1,16 @@
+{
+"type": "FeatureCollection",
+"name": "Bus_Stand",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": 1, "OBJECTID_1": 327.0, "Name": "Arjuni", "STNCODE": "27", "DVNCODE": "2703", "DTNCODE": "507", "THNCODE": "04050", "VINCODE": "538290", "VIL_NAME": "Arjuni", "GPNCODE": "175290" }, "geometry": { "type": "Point", "coordinates": [ 80.020995347957012, 20.820007928822918, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 2, "OBJECTID_1": 354.0, "Name": "Deori", "STNCODE": "27", "DVNCODE": "2703", "DTNCODE": "507", "THNCODE": "04051", "VINCODE": "538467", "VIL_NAME": "Deori (CT)", "GPNCODE": "175330" }, "geometry": { "type": "Point", "coordinates": [ 80.3661939720742, 21.074430059399788, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 3, "OBJECTID_1": 378.0, "Name": "Salekasa", "STNCODE": "27", "DVNCODE": "2703", "DTNCODE": "507", "THNCODE": "04048", "VINCODE": "538065", "VIL_NAME": "Amgaon kh. (CT)", "GPNCODE": "175598" }, "geometry": { "type": "Point", "coordinates": [ 80.490018677520027, 21.3045847399938, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 4, "OBJECTID_1": 380.0, "Name": "Goregaon", "STNCODE": "27", "DVNCODE": "2703", "DTNCODE": "507", "THNCODE": "04045", "VINCODE": "537675", "VIL_NAME": "Goregaon", "GPNCODE": "175497" }, "geometry": { "type": "Point", "coordinates": [ 80.205154008250929, 21.346864738217164, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 5, "OBJECTID_1": 386.0, "Name": "Amgaon_1", "STNCODE": "27", "DVNCODE": "2703", "DTNCODE": "507", "THNCODE": "04047", "VINCODE": "537973", "VIL_NAME": "Risama (CT)", "GPNCODE": "175235" }, "geometry": { "type": "Point", "coordinates": [ 80.378079102868355, 21.369557657859673, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 6, "OBJECTID_1": 388.0, "Name": "Amgaon_2", "STNCODE": "27", "DVNCODE": "2703", "DTNCODE": "507", "THNCODE": "04047", "VINCODE": "537972", "VIL_NAME": "Amgaon bk. (CT)", "GPNCODE": "175187" }, "geometry": { "type": "Point", "coordinates": [ 80.389784469977371, 21.37291641615974, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 7, "OBJECTID_1": 390.0, "Name": "Tirora", "STNCODE": "27", "DVNCODE": "2703", "DTNCODE": "507", "THNCODE": "04044", "VINCODE": "802715", "VIL_NAME": "Tirora (M Cl)", "GPNCODE": "120000" }, "geometry": { "type": "Point", "coordinates": [ 79.927116705071967, 21.401999027932845, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 8, "OBJECTID_1": 393.0, "Name": "Gondia_2", "STNCODE": "27", "DVNCODE": "2703", "DTNCODE": "507", "THNCODE": "04046", "VINCODE": "802716", "VIL_NAME": "Gondiya (M Cl)", "GPNCODE": "120000" }, "geometry": { "type": "Point", "coordinates": [ 80.196578488706336, 21.454976711905772, 0.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 9, "OBJECTID_1": 394.0, "Name": "Gondia_1", "STNCODE": "27", "DVNCODE": "2703", "DTNCODE": "507", "THNCODE": "04046", "VINCODE": "802716", "VIL_NAME": "Gondiya (M Cl)", "GPNCODE": "120000" }, "geometry": { "type": "Point", "coordinates": [ 80.201621358838679, 21.469980062929608, 0.0 ] } }
+]
+}
