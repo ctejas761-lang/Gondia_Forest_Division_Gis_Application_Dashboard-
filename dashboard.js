@@ -395,7 +395,18 @@ proj4.defs("EPSG:32643", "+proj=utm +zone=43 +datum=WGS84 +units=m +no_defs");
 
 function fetchGeoJSON(url) {
   function fetchStaticFile() {
-    var staticUrl = url.split('/').map(encodeURIComponent).join('/');
+    var staticPath = url;
+    if (staticPath.indexOf('data/boundaries/') === 0) {
+      var fileName = staticPath.slice('data/boundaries/'.length);
+      var folder = fileName === 'Distric_boundary.geojson' || fileName.indexOf('godiya_') === 0
+        ? 'Distric_Boundry'
+        : 'Boundray';
+      staticPath = folder + '/' + fileName;
+    } else if (staticPath.indexOf('data/') === 0) {
+      staticPath = staticPath.slice('data/'.length);
+    }
+
+    var staticUrl = staticPath.split('/').map(encodeURIComponent).join('/');
     return fetch(staticUrl);
   }
 
